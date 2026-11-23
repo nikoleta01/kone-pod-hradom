@@ -55,6 +55,25 @@
     "visitParkingLabel": "Kde zaparkovať",
     "visitParkingBody": "Zaparkovať môžete priamo v našom areáli."
   },
+  "news": {
+    "title": "Aktuality",
+    "labels": {
+      "duration": "Trvanie",
+      "price": "Cena"
+    },
+    "duration": "{minutes, plural, one {# minúta} few {# minúty} other {# minút}}",
+    "source": {
+      "facebook": "Príspevok na Facebooku",
+      "instagram": "Príspevok na Instagrame"
+    },
+    "posts": {
+      "vianocne-fotenie": {
+        "title": "Vianočné limitované mini fotenie s koníkmi",
+        "body": "Pozývame vás na malé vianočné dobrodružstvo pod hradom Krásna Hôrka. Sviatočná dekorácia, naši štvornohí spoločníci a fotografie trochu iné než tie tradičné vianočné.",
+        "imageAlt": "Plagát: Vianočné fotenie pri koníkoch. OZ Tymian, Kone pod hradom, Krásnohorské Podhradie. Fotograf vozarova.angelika. Usmiate dievčatko v ružovej prilbe sedí s rozpaženými rukami na koni ozdobenom vianočnou girlandou."
+      }
+    }
+  },
   "faq": {
     "title": "Často kladené otázky",
     "lead": "Na toto sa nás rodičia pýtajú najčastejšie. Ak tu odpoveď nenájdete, zavolajte nám.",

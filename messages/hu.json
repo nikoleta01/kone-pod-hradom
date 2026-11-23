@@ -55,6 +55,25 @@
     "visitParkingLabel": "Hol lehet parkolni",
     "visitParkingBody": "Közvetlenül a területünkön parkolhat."
   },
+  "news": {
+    "title": "Hírek",
+    "labels": {
+      "duration": "Időtartam",
+      "price": "Ár"
+    },
+    "duration": "{minutes} perc",
+    "source": {
+      "facebook": "A bejegyzés a Facebookon",
+      "instagram": "A bejegyzés az Instagramon"
+    },
+    "posts": {
+      "vianocne-fotenie": {
+        "title": "Limitált karácsonyi mini fotózás a lovakkal",
+        "body": "Meghívunk egy kis karácsonyi kalandra a krasznahorkai vár alá. Ünnepi dekoráció, négylábú társaink és a hagyományos karácsonyi képektől kicsit eltérő fotók.",
+        "imageAlt": "Plakát: Karácsonyi fotózás a lovakkal. OZ Tymian, Kone pod hradom, Krásnohorské Podhradie. Fotós: vozarova.angelika. Mosolygó kislány rózsaszín sisakban, széttárt karokkal ül egy karácsonyi füzérrel díszített lovon."
+      }
+    }
+  },
   "faq": {
     "title": "Gyakran ismételt kérdések",
     "lead": "Ezeket kérdezik tőlünk a szülők a leggyakrabban. Ha nem találja a választ, hívjon minket.",

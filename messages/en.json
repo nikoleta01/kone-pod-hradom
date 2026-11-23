@@ -55,6 +55,25 @@
     "visitParkingLabel": "Where to park",
     "visitParkingBody": "You can park right on our grounds."
   },
+  "news": {
+    "title": "News",
+    "labels": {
+      "duration": "Duration",
+      "price": "Price"
+    },
+    "duration": "{minutes, plural, one {# minute} other {# minutes}}",
+    "source": {
+      "facebook": "See the post on Facebook",
+      "instagram": "See the post on Instagram"
+    },
+    "posts": {
+      "vianocne-fotenie": {
+        "title": "Limited Christmas mini photo shoot with the horses",
+        "body": "We invite you on a small Christmas adventure below Krásna Hôrka castle. Festive decorations, our four-legged companions and photos a little different from the traditional Christmas ones.",
+        "imageAlt": "Poster: Christmas photo shoot with the horses. OZ Tymian, Kone pod hradom, Krásnohorské Podhradie. Photographer vozarova.angelika. A smiling girl in a pink helmet sits with her arms spread wide on a horse decorated with a Christmas garland."
+      }
+    }
+  },
   "faq": {
     "title": "Frequently asked questions",
     "lead": "These are the questions parents ask us most. If yours isn’t here, give us a call.",

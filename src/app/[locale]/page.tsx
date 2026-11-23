@@ -6,6 +6,7 @@ import { HeroSection } from "@/components/home/hero-section";
 import { LogSpine } from "@/components/home/entry";
 import { IntroEntry } from "@/components/home/intro-entry";
 import { ServicesEntry } from "@/components/home/services-entry";
+import { NewsEntry } from "@/components/home/news-entry";
 import { VisitEntry } from "@/components/home/visit-entry";
 import { FaqEntry } from "@/components/home/faq-entry";
 import { EkovanSection } from "@/components/home/ekovan-section";
@@ -35,6 +36,7 @@ export default async function HomePage({ params }: Props) {
       <HeroSection />
       <LogSpine>
         <ServicesEntry />
+        <NewsEntry />
         <IntroEntry />
         <VisitEntry />
         <FaqEntry />
