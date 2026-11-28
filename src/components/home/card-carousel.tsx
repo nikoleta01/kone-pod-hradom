@@ -3,8 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { HorseshoeMark } from "@/components/horseshoe-mark";
 
-/** How far the side cards shrink and fade, at one card's distance. */
-const STEP_BACK = { scale: 0.12, fade: 0.3 };
+/**
+ * How far the side cards shrink and fade, at one card's distance. Only a
+ * narrow slice of each neighbour shows at the screen's edges, so the step
+ * has to be clear to read at all: 12% / 30% was invisible on a real phone.
+ */
+const STEP_BACK = { scale: 0.2, fade: 0.5 };
 /** The width under which the row is a carousel; from sm up it is a grid. */
 const PHONE = "(max-width: 639px)";
 
@@ -83,7 +87,14 @@ export function CardCarousel({
           return;
         }
         const offset = Math.min(1, distance / item.offsetWidth);
-        el.style.transform = `scale(${1 - STEP_BACK.scale * offset})`;
+        const scale = 1 - STEP_BACK.scale * offset;
+        // A card shrinks around its own centre, so its inner edge would
+        // pull away from the middle card and widen the gap. Slide it
+        // towards the middle by exactly what it lost, so the gap stays the
+        // row's own 8px at every point of the swipe.
+        const towardMiddle = Math.sign(mid - centreOf(item));
+        const shift = (towardMiddle * (1 - scale) * item.offsetWidth) / 2;
+        el.style.transform = `translateX(${shift}px) scale(${scale})`;
         el.style.opacity = String(1 - STEP_BACK.fade * offset);
       });
       setActive(nearest);

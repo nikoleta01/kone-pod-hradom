@@ -4,10 +4,19 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { TbChevronLeft, TbChevronRight, TbX } from "react-icons/tb";
-import type { Photo } from "@/content/photos";
+import { seasons, type Photo, type Season } from "@/content/photos";
+
+/** Shown after each season's heading; decorative, so hidden from screen readers. */
+const SEASON_EMOJI: Record<Season, string> = {
+  spring: "🌸",
+  summer: "☀️",
+  autumn: "🍂",
+  winter: "🥶",
+};
 
 /**
- * The gallery grid, where every photo opens a full-screen carousel.
+ * The gallery, one section per season (spring to winter). Every photo
+ * opens a full-screen carousel that runs through all the seasons in order.
  *
  * The modal is the native `<dialog>`: it brings Escape to close, keeps
  * keyboard focus inside while open and returns it to the photo that opened
@@ -15,7 +24,11 @@ import type { Photo } from "@/content/photos";
  * phone swipes through them; the arrow buttons and the arrow keys scroll
  * the same row.
  */
-export function GalleryLightbox({ photos }: { photos: Photo[] }) {
+export function GalleryLightbox({ photos: unordered }: { photos: Photo[] }) {
+  // In season order, so the carousel steps through them as they appear.
+  const photos = seasons.flatMap((season) =>
+    unordered.filter((photo) => photo.season === season),
+  );
   const t = useTranslations("gallery");
   const dialogRef = useRef<HTMLDialogElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -74,31 +87,50 @@ export function GalleryLightbox({ photos }: { photos: Photo[] }) {
 
   return (
     <>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {photos.map((photo, index) => (
-          <li
-            key={photo.id}
-            className="overflow-hidden rounded-xl border border-brown bg-card/40"
-          >
-            <button
-              type="button"
-              onClick={() => open(index)}
-              className="group block w-full cursor-zoom-in focus-visible:-outline-offset-4"
-            >
-              <Image
-                src={photo.src}
-                alt={t(`photos.${photo.id}`)}
-                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                placeholder="blur"
-                className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                style={
-                  photo.position ? { objectPosition: photo.position } : undefined
-                }
-              />
-            </button>
-          </li>
-        ))}
-      </ul>
+      <div className="space-y-12 sm:space-y-16">
+        {seasons
+          .filter((season) => photos.some((photo) => photo.season === season))
+          .map((season) => (
+            <section key={season} aria-labelledby={`season-${season}`}>
+              <h2
+                id={`season-${season}`}
+                className="mb-6 font-serif text-3xl text-charcoal md:text-4xl"
+              >
+                {t(`seasons.${season}`)}{" "}
+                <span aria-hidden="true">{SEASON_EMOJI[season]}</span>
+              </h2>
+              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {photos.map((photo, index) =>
+                  photo.season === season ? (
+                    <li
+                      key={photo.id}
+                      className="overflow-hidden rounded-xl border border-brown bg-card/40"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => open(index)}
+                        className="group block w-full cursor-zoom-in focus-visible:-outline-offset-4"
+                      >
+                        <Image
+                          src={photo.src}
+                          alt={t(`photos.${photo.id}`)}
+                          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                          placeholder="blur"
+                          className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                          style={
+                            photo.position
+                              ? { objectPosition: photo.position }
+                              : undefined
+                          }
+                        />
+                      </button>
+                    </li>
+                  ) : null,
+                )}
+              </ul>
+            </section>
+          ))}
+      </div>
 
       <dialog
         ref={dialogRef}

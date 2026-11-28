@@ -36,7 +36,10 @@ export default async function HomePage({ params }: Props) {
       <HeroSection />
       <LogSpine>
         <ServicesEntry />
-        <NewsEntry />
+      </LogSpine>
+      {/* Full-width band, so it sits outside the shared column. */}
+      <NewsEntry />
+      <LogSpine>
         <IntroEntry />
         <VisitEntry />
         <FaqEntry />

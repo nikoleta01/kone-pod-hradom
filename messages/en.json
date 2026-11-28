@@ -33,6 +33,8 @@
     "heroTitle": "Horses below the castle",
     "thesis": "We are the Tymián civic association, offering horse rides and relaxing walks.",
     "heroCta": "What can you do here?",
+    "heroVideoPlay": "Play video",
+    "heroVideoPause": "Pause video",
     "workshopSchedule": "Creative workshop: Tuesdays 14:00 – 15:00",
     "outdoors": "Outdoors, in the fresh air",
     "callNote": "We arrange dates by phone.",
@@ -141,40 +143,276 @@
   "services": {
     "title": "Experiences",
     "lead": "Time with horses and the forest, all year round",
-    "intro": "We adapt each programme to the age and experience of the group. Dates are arranged in advance. Call us and we will suggest what will suit your child.",
     "items": {
       "vozenie-deti": {
         "title": "Therapeutic riding",
         "description": "Calm, safe rides in nature – a small child's first contact with a horse, always led on foot.",
-        "short": "A first ride, always led."
+        "short": "A first ride, always led.",
+        "tagline": "Every child is unique. The way to a horse can be unique too.",
+        "summary": "Time with a horse can be a lovely experience for a child, and also a chance to grow. Our therapeutic riding is led by a special needs educator, who adapts each session to every child's individual needs, possibilities and abilities.",
+        "age": "According to the child's needs",
+        "duration": "Individual, as the child needs",
+        "highlights": [
+          {
+            "icon": "guide",
+            "label": "Led by",
+            "value": "A special needs educator"
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Through calm and safe contact with a horse, we make room to develop trust, communication, perception, concentration and self-confidence. Step by step, the child can build a relationship with the horse, get to know its behaviour, feel its movement and experience closeness with the animal.",
+            "The riding itself and the activities around it are adapted to each child. Some children first need time to get to know the horse, others look forward to their first moments in the saddle. We respect every child's own pace and create a place where they can feel accepted, safe and at ease.",
+            "We approach every child individually. Before the first session, we talk with the parents about the child's needs, possibilities, abilities and expectations. This lets us prepare the most suitable session and a pleasant setting in which the child will feel good. Our aim is for every session to be a positive experience that respects the child's uniqueness."
+          ],
+          "listTitle": "What can the child develop through the activity?",
+          "list": [
+            "Trust, self-confidence and a sense of safety.",
+            "Communication and social skills.",
+            "Concentration and awareness of their surroundings.",
+            "Movement coordination and balance.",
+            "The ability to form a bond and respect the needs of a living creature."
+          ],
+          "closing": "Our aim is for every child to leave with a smile, a new experience and the feeling of having managed something wonderful."
+        }
       },
       "lesna-pedagogika": {
         "title": "Forest pedagogy",
         "description": "Discovering the forest with every sense. Experiences that build a relationship with nature and self-confidence.",
-        "short": "The forest with every sense."
+        "short": "The forest with every sense.",
+        "tagline": "The best classroom is one where we learn with all our senses.",
+        "summary": "Nature offers children endless ways to discover, explore and learn. Through forest pedagogy we take learning straight into the natural world, where children become active explorers and gain knowledge through their own experience.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Kindergartens",
+              "Primary schools",
+              "School groups"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Our programmes are for kindergartens and primary schools, school groups and children who want to get to know the world around them a little differently. We use the principles of forest pedagogy, which bring together environmental education, experiential learning, movement and play. Children learn not only by listening, but above all by observing, investigating, asking questions and finding their own answers.",
+            "During the programme we get to know trees, plants, animals and their natural habitats. We uncover the secrets of how nature works, explore how living things depend on each other and talk about why it matters to protect the environment. Through themed games, search tasks, observation and hands-on activities, we turn new information into experiences that children remember more easily.",
+            "An important part of the programme is building cooperation, independence, creativity and a responsible attitude to nature. Children learn to work in a group, notice details, respect living things and realise that they, too, are part of the natural world.",
+            "Our aim is for children to take away not only new knowledge, but above all a positive relationship with nature and the wish to keep exploring and protecting it."
+          ],
+          "listTitle": "What do children learn and develop?",
+          "list": [
+            "Getting to know plants, trees, animals and natural ecosystems.",
+            "Understanding relationships and connections in nature.",
+            "Environmental awareness and a responsible attitude to the environment.",
+            "Observation skills, logical thinking and natural curiosity.",
+            "Cooperation, communication, independence and creativity.",
+            "The ability to learn through their own experiences."
+          ],
+          "closing": "Let children discover the world right where it happens. Because what they experience first-hand, they remember for much longer."
+        }
       },
       "workshopy": {
         "title": "Creative workshops",
         "description": "Making things from the natural materials we find around us. We make, we discover, we experience nature.",
-        "short": "Making things from nature."
+        "short": "Making things from nature.",
+        "tagline": "When nature inspires a child's imagination and ordinary treasures become extraordinary works.",
+        "summary": "Nature is full of colours, shapes, scents and materials that hold endless possibilities for making things. In our creative workshops we give children room to discover their own creativity, develop their imagination and turn nature's treasures into original creations.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Kindergartens",
+              "Primary schools",
+              "School groups",
+              "Families and children who love to make and discover"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "In our creative sessions we work with natural materials such as leaves, pine cones, twigs, pebbles, flowers and other things found in nature. Children get to know them, combine them and use them to make their own decorations, pictures and small creations. Every workshop brings a different theme and new ways to draw inspiration from the world around us.",
+            "Making things is not only about the finished piece, but above all about the process of discovery and the joy of creating something of your own. Children experiment with different materials, colours and textures, learn to work with their own ideas and gain the courage to make something from their own imagination. We support their independence and originality, because every creation is unique and reflects the personality of its young maker.",
+            "The workshops are also a natural way to develop fine motor skills, hand and eye coordination, patience and the ability to concentrate. Children learn to see the value of natural materials, discover ways to reuse them and grow a more caring relationship with the environment.",
+            "The programme is suitable for individual visitors, kindergartens and school groups alike. We adapt what we make to the children's age and the current theme, so that every participant takes home not only their own creation but also a lovely experience."
+          ],
+          "listTitle": "What do children develop through making things?",
+          "list": [
+            "Imagination, creativity and their own ideas.",
+            "Fine motor skills and movement coordination.",
+            "Patience, concentration and independence.",
+            "The ability to experiment and combine different materials.",
+            "A sense of colour, shape and texture.",
+            "A positive relationship with nature and the use of natural resources."
+          ],
+          "closing": "Every child is a little artist. All they need is room, a bit of inspiration, and nature will take care of the rest."
+        }
       },
       "senzoricke-hry": {
         "title": "Sensory games",
         "description": "Games where children get to know nature by touch, smell and sound.",
-        "short": "Nature by touch, smell, sound."
+        "short": "Nature by touch, smell, sound.",
+        "tagline": "Little hands, bare feet and big discoveries. The world is full of experiences, all it takes is to start exploring it with every sense.",
+        "summary": "For the youngest children, every day is full of new discoveries. Every touch, sound, scent or new surface is a chance to get to know the world around them. Our sensory games make room for natural exploration through all the senses, playfully, without pressure and respecting each child's own pace.",
+        "age": "6 months to 5 years",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Babies and toddlers with their parents",
+              "Preschool children",
+              "Children's groups",
+              "Kindergartens"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "During the activities, children get to know different natural materials, their textures, colours, scents and sounds. They handle all kinds of objects, pour, sort, touch, watch and experiment. At prepared sensory stations they discover new stimuli and gain their first experiences of the world around them.",
+            {
+              "lead": "The sensory path",
+              "text": "is one of the special features of our grounds. It lets children explore different surfaces and materials above all through the soles of their feet. As they walk across each section, they feel different textures, temperatures and sensations. Every step is a new discovery that supports natural curiosity and awareness of their own body."
+            },
+            {
+              "lead": "Our horse friend is part of the sensory adventure too.",
+              "text": "The horse becomes a unique, living sensory element through which children see the animal world from a completely different perspective. Under expert supervision and following safety rules, they can stroke the horse and feel its warmth, coat, scent and natural movement. Children for whom it is suitable can also, accompanied by a responsible adult, try sitting briefly on the horse without a saddle, to feel its body, warmth and gentle movements directly. Everything happens calmly, sensitively and with respect for both the child and the horse."
+            },
+            "We prepare the activities with the children's age and developmental stage in mind. The youngest can explore simple sensory stimuli together with a parent, while older children get room for more independent exploring, sorting, comparing and playful tasks.",
+            "Sensory games support the development of sensory perception, fine and gross motor skills, movement coordination and natural curiosity. They also give children the chance to discover new things, gain experience and enjoy finding things out for themselves."
+          ],
+          "listTitle": "What do children develop through the activities?",
+          "list": [
+            "Touch, sight, hearing and smell.",
+            "A feel for different surfaces, materials and textures.",
+            "A sense of warmth, movement and contact with a living creature.",
+            "Fine and gross motor skills.",
+            "Movement coordination and awareness of their own body.",
+            "Natural curiosity, attention and the ability to explore.",
+            "Independence and the courage to discover new stimuli."
+          ],
+          "closing": "Every touch is a discovery, every step a new adventure and every encounter with nature a chance to learn something new."
+        }
       },
       "jazdenie": {
         "title": "Horse riding",
-        "description": "Led riding on the grounds for beginners and the more experienced, always supervised."
+        "description": "Led riding on the grounds for beginners and the more experienced, always supervised.",
+        "tagline": "Feel the joy of riding and discover the unique bond between people and horses!",
+        "summary": "Horse riding is a lovely way to spend time actively, out in nature and in the company of these remarkable animals. On our grounds we offer led riding for children and anyone who wants to try riding for the first time or already has some experience.",
+        "age": "Depending on the rider's experience, abilities and possibilities",
+        "duration": "Depending on the type of riding, as agreed individually",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Children, families and anyone interested in riding",
+              "Beginners",
+              "More experienced riders who want to keep improving"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Beginners gradually get to know the basics of riding: how to sit properly in the saddle and feel the horse's movement, and they gain their first riding experience. More experienced riders have room to develop their skills, refine their technique and grow more confident in the saddle.",
+            "We adapt every ride to the rider's experience, abilities and own pace. Everything happens under supervision so the activity stays safe, and we take care that horses are handled properly, with mutual respect and comfort for both rider and animal.",
+            "Riding is about more than moving in the saddle. It helps develop balance, coordination, good posture, concentration and responsibility. It also builds trust between people and horses, and teaches patience and respect for a living creature.",
+            "Whether you want to take your first steps as a rider or already have experience with horses, you will find room here for new experiences, movement and the joy of riding."
+          ],
+          "listTitle": "What do riders develop through the activity?",
+          "list": [
+            "Balance, movement coordination and body stability.",
+            "Good posture and movement skills.",
+            "Concentration, attention and the ability to react.",
+            "Self-confidence, patience and responsibility.",
+            "Communication and mutual understanding between people and horses.",
+            "Respect for animals and their needs."
+          ],
+          "closing": "Every ride is a new experience. All it takes is to get past the first uncertainty, climb into the saddle and let the world of horses lead the way."
+        }
       },
       "zoznamenie-s-konmi": {
         "title": "Getting to know the horses",
         "description": "Meeting the horses and helping care for them on our grounds: grooming, feeding, getting them ready.",
-        "short": "Grooming, feeding, tacking up."
+        "short": "Grooming, feeding, tacking up.",
+        "tagline": "Horses are remarkable animals that can teach us patience, respect, trust and sensitivity.",
+        "summary": "We invite you to get to know their world up close and discover that caring for a horse brings far more than the joy of being near it. During a visit to our grounds, children and adults meet the horses and learn about their nature, needs and everyday life. They find out how horses communicate, what they like, what they eat and everything they need to feel good.",
+        "age": "Depending on the programme and each participant's possibilities",
+        "duration": "Depending on the type of programme, as agreed individually",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Children and families",
+              "Kindergartens",
+              "Primary schools",
+              "School groups",
+              "All animal lovers"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "The programme includes hands-on horse care. Participants can try brushing, cleaning the coat, getting a horse ready and, where possible, feeding it. We show how to approach a horse properly, how to communicate with it and why it matters to respect its natural behaviour.",
+            "The whole visit is accompanied and supervised, with an emphasis on safety, a calm approach and respect for the animals' needs. The programme also suits those who have no experience with horses yet or are only gradually finding their way to them.",
+            "Being around horses naturally develops empathy, responsibility, patience and the ability to sense the needs of other living creatures. Children learn that an animal is not a toy but a living being that needs our attention, care and respect."
+          ],
+          "listTitle": "What do participants learn and develop?",
+          "list": [
+            "Getting to know horses, their nature and natural behaviour.",
+            "The basics of everyday horse care.",
+            "A correct and safe approach to animals.",
+            "Empathy, patience and responsibility.",
+            "Communication and building a bond with an animal.",
+            "Respect for the needs and natural behaviour of living creatures."
+          ],
+          "closing": "You might leave with just a few horse hairs on your clothes, but certainly also with a lovely experience and a new friendship."
+        }
       },
       "ekocentrum-programy": {
         "title": "Eco-centre programmes",
-        "description": "Environmental education programmes at the eco-centre being built beside the horses."
+        "description": "Environmental education programmes at the eco-centre being built beside the horses.",
+        "tagline": "Nature is the best classroom, and every day it offers us plenty of chances for new knowledge and discoveries.",
+        "summary": "In our eco-centre, now being prepared, we want to create a place where learning connects with experience, hands-on practice and direct contact with nature. We are preparing environmental education programmes mainly for kindergartens and primary schools and school groups, but also for families with children and anyone interested in nature.",
+        "age": "Depending on the specific programme",
+        "duration": "Depending on the focus and scope of the chosen programme",
+        "note": {
+          "title": "The eco-centre is being prepared",
+          "body": "We will soon share more about its programmes and how to visit."
+        },
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Who it is for",
+            "value": [
+              "Kindergartens",
+              "Primary schools",
+              "School groups",
+              "Families with children",
+              "Anyone interested in environmental education"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Through experiential learning, themed activities, games, observation and practical demonstrations, children will get to know the world of plants, animals, natural ecosystems and the relationships between them. We will show them why it matters to protect the environment and use natural resources responsibly, and how each of us can help make the planet healthier.",
+            "A big part of our programmes will be linking environmental education with the world of horses and life on our grounds. Children will be able to see nature in a wider context: from plants and why they matter, to animals, their needs and their place in the natural world.",
+            "When designing the programmes, we focus on what suits each age, on getting children actively involved and on learning through their own experience. We do not want children only to listen to new information. We want them to ask, investigate, think, discover and gradually build their own relationship with nature.",
+            "Our aim is to create a place where environmental education becomes an adventure, and where children realise that we can only protect nature when we know and understand it."
+          ],
+          "listTitle": "What will children discover and develop?",
+          "list": [
+            "Getting to know plants, animals and natural ecosystems.",
+            "Understanding relationships and connections in nature.",
+            "Environmental awareness and a responsible attitude to the environment.",
+            "Why protecting natural resources and biodiversity matters.",
+            "Observation skills, critical thinking and natural curiosity.",
+            "Cooperation, independence and the ability to learn through experience."
+          ],
+          "closing": "We believe that children who get to know and understand nature will also want to protect it."
+        }
       }
     },
     "ageLabel": "Age",
@@ -186,12 +424,12 @@
     "capacityValue": "up to {count} people",
     "termsPending": "Duration, group size and price are agreed by phone.",
     "photoPending": "Photograph to come",
-    "priceOnRequest": "Price on request"
+    "readMore": "Read more",
+    "readLess": "Show less"
   },
   "ekovan": {
     "title": "Ekovan – the eco-centre beside the horses",
-    "lead": "A space joining contact with horses, environmental education and rest in nature.",
-    "body": "The project aims to create a place for families with children, schools and travellers to have authentic contact with nature and animals.",
+    "lead": "A space for families with children, schools and travellers, joining contact with horses, environmental education and rest in nature.",
     "partsTitle": "What Ekovan will contain",
     "parts": {
       "maringotka": {
@@ -228,7 +466,28 @@
       }
     },
     "statusTitle": "Project status",
-    "statusBody": "The project is under construction. We post about each phase on our social channels."
+    "statusBody": "The project is under construction. We post about each phase on our <fbLink>social channels</fbLink>.",
+    "updatesPostLink": "Full post on Facebook",
+    "updates": {
+      "blizi-sa-finale": {
+        "title": "Ekovan is nearing the finish",
+        "body": "Important parts of our facilities have gone up, and the place we want to create for children, families, nature and, of course, our horses is taking ever clearer shape. A few final steps and finishing touches are still ahead, but we are already looking forward to showing you the result of all this work.",
+        "imageAlt": {
+          "0": "Drone view of the Ekovan grounds in autumn: a sand riding arena with wooden fencing, two dark container buildings with a wooden terrace beside it, raised beds, and pasture and woodland all around.",
+          "1": "The new sand riding arena with brown wooden fencing, dark container buildings and autumn trees behind it, and Krásna Hôrka castle on its hill against a blue sky."
+        }
+      },
+      "start-projektu": {
+        "title": "Ekovan is underway",
+        "body": "We are delighted to announce that we have officially started building the project Ekovan – the eco-centre beside the horses, co-funded by the Košice Self-Governing Region through the Terra Incognita programme. A new nature eco-centre will open in Krásnohorské Podhradie, joining contact with horses, environmental education, creative workshops and rest in nature. It will bring a new space for families with children, schools, travellers and the local community. Thank you for your support; we look forward to sharing this unique place with you soon.",
+        "imageAlt": {
+          "0": "Drone view of the prepared site in summer: levelled bare ground with a power line pole, a dirt road and trees beside it, and the village and Krásna Hôrka castle in the distance. In the corner, a strip with the logos of the Košice Self-Governing Region and Košice Region and the text: The project was co-funded by the Košice Self-Governing Region through the Terra Incognita programme.",
+          "1": "Churned bare ground seen from ground level, with an excavator, green trees and hills beyond under a blue sky with clouds.",
+          "2": "Visualisation of the finished grounds: a girl in a helmet on a horse led by an instructor around a sand arena with wooden fencing, wooden container buildings, garden beds and trees behind, and Krásna Hôrka castle above.",
+          "3": "Site plan from above: a sand riding arena, two buildings with a terrace and tables, a path leading to herb beds and benches, and a row of trees along the edge."
+        }
+      }
+    }
   },
   "gallery": {
     "title": "Gallery",
@@ -238,6 +497,12 @@
     "previous": "Previous photo",
     "next": "Next photo",
     "counter": "{current} / {total}",
+    "seasons": {
+      "spring": "Spring",
+      "summer": "Summer",
+      "autumn": "Autumn",
+      "winter": "Winter"
+    },
     "photos": {
       "zima-pod-hradom": "Two black horses in a snowy paddock, with Krásna Hôrka Castle above them.",
       "deti-v-prirode": "Children on a blanket in the grass, one holding a beetle on their palm.",
@@ -249,7 +514,13 @@
       "tvorive-dielne-2": "Children and parents at an outdoor table, stamping fruit prints onto paper with paint.",
       "fotenie-s-konmi": "A girl in a denim jacket lies smiling across the back of a grazing chestnut horse.",
       "carousel-left": "A child in a white helmet on a dark horse beneath a wooden fence rail, against the evening sky.",
-      "carousel-right": "A rider in a white helmet canters a dark horse across the arena at sunset."
+      "carousel-right": "A rider in a white helmet canters a dark horse across the arena at sunset.",
+      "terapeuticke-jazdenie": "A woman beside a chestnut horse and a girl in the saddle both hold coloured rings above their heads.",
+      "lesna-pedagogika": "Children sit on straw bales around a wooden table outdoors while a leader talks to them, with a chestnut horse in the foreground.",
+      "tvorive-dielne-ponuka": "Children and adults sit on straw around a pallet table, painting on paper and making things from twigs and goldenrod.",
+      "senzoricke-hry-ponuka": "Children sit with a leader on a flowery blanket in the grass, around bowls of corn, sunflower seeds and grain to explore by touch.",
+      "zoznamovanie-ponuka": "A girl with a ponytail brushes a chestnut horse by the wooden fence, with parents and children standing around.",
+      "ekocentrum-ponuka": "Two children in pink jackets at a pallet table with carved pumpkins, beads, markers and other craft supplies."
     }
   },
   "contact": {
@@ -262,9 +533,7 @@
     "phonePending": "Phone number to come",
     "addressLabel": "Address",
     "addressValue": "Krásnohorské Podhradie, Slovakia",
-    "socialLabel": "Social channels",
-    "orgTitle": "Operated by",
-    "orgName": "OZ Tymián – horses below the castle"
+    "socialLabel": "Social channels"
   },
   "footer": {
     "tagline": "Time with horses and forest pedagogy in Krásnohorské Podhradie.",

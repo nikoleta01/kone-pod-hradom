@@ -7,6 +7,8 @@ type Props = {
   src: string;
   title: string;
   unlockLabel: string;
+  /** Size and edge of the map; defaults to the home page card's top panel. */
+  className?: string;
 };
 
 /**
@@ -17,7 +19,12 @@ type Props = {
  * click or tap unlocks it. It locks again when the pointer leaves, or on a
  * tap anywhere else on the page.
  */
-export function MapEmbed({ src, title, unlockLabel }: Props) {
+export function MapEmbed({
+  src,
+  title,
+  unlockLabel,
+  className = "h-72 border-b border-brown md:h-96",
+}: Props) {
   const [active, setActive] = useState(false);
   const wrapperRef = useRef<HTMLDivElement>(null);
 
@@ -32,19 +39,46 @@ export function MapEmbed({ src, title, unlockLabel }: Props) {
     return () => document.removeEventListener("pointerdown", onPointerDown);
   }, [active]);
 
+  /*
+   * The OpenStreetMap embed lays its tiles out once, for the size the frame
+   * has when it loads, and never redraws on a resize: a frame that grows
+   * afterwards shows a blank strip. So when the frame really changes size
+   * (window resized, phone rotated) the iframe is remounted to draw afresh.
+   */
+  const [frameKey, setFrameKey] = useState(0);
+  useEffect(() => {
+    const el = wrapperRef.current;
+    if (!el) return;
+    let lastSize = `${el.clientWidth}x${el.clientHeight}`;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const observer = new ResizeObserver(() => {
+      const size = `${el.clientWidth}x${el.clientHeight}`;
+      if (size === lastSize) return;
+      lastSize = size;
+      clearTimeout(timer);
+      timer = setTimeout(() => setFrameKey((key) => key + 1), 300);
+    });
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      clearTimeout(timer);
+    };
+  }, []);
+
   return (
     <div
       ref={wrapperRef}
       onMouseLeave={() => setActive(false)}
-      className="group relative border-b border-brown"
+      className={`group relative ${className}`}
     >
       <iframe
+        key={frameKey}
         src={src}
         title={title}
         loading="lazy"
         referrerPolicy="no-referrer"
         tabIndex={active ? 0 : -1}
-        className={`block h-72 w-full rounded-t-[11px] md:h-96 ${
+        className={`block h-full w-full rounded-t-[11px] ${
           active ? "" : "pointer-events-none"
         }`}
       />

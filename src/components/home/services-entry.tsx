@@ -123,11 +123,13 @@ export async function ServicesEntry() {
         either side. The row runs edge to edge (-mx-4), and its side padding
         (14vw) lets a 72vw card sit exactly in the middle, so even the first
         and last cards centre, with empty space on their outer side. It opens
-        on the first card. From sm up it is the grid.
+        on the first card. From sm up it is the grid. `relative` makes the
+        row the reference for each card's offsetLeft, which the carousel
+        compares with the row's own scroll position.
       */}
       <ul
         id={ROW_ID}
-        className="-mx-4 mt-6 flex snap-x snap-mandatory gap-2 overflow-x-auto px-[14vw] py-2 [scrollbar-width:none] sm:mx-0 sm:mt-8 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:py-0 lg:grid-cols-6 [&::-webkit-scrollbar]:hidden">
+        className="relative -mx-4 mt-6 flex snap-x snap-mandatory gap-2 overflow-x-auto px-[14vw] py-2 [scrollbar-width:none] sm:mx-0 sm:mt-8 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:py-0 lg:grid-cols-6 [&::-webkit-scrollbar]:hidden">
         {cards.map((card, index) => {
           const [photo, ...extraPhotos] = card.photos;
           const zoom =
@@ -183,7 +185,7 @@ export async function ServicesEntry() {
                 </div>
 
                 {card.isNew ? (
-                  <span className="absolute left-4 top-4 rounded-xl border border-cream/70 bg-emerald px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-cream">
+                  <span className="absolute left-4 top-4 rounded-xl bg-chestnut px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-cream">
                     {tPhotoShoots("badge")}
                   </span>
                 ) : null}

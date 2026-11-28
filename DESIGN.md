@@ -10,6 +10,7 @@ colors:
   charcoal: "#262b26"
   charcoal-soft: "#4a534c"
   brown: "#6b4a31"
+  chestnut: "#b5532f"
 typography:
   display:
     fontFamily: "Newsreader, Georgia, serif"
@@ -56,7 +57,7 @@ Structure comes from the logbook itself, not from a staging device layered on to
 
 ## Colors
 
-Restrained strategy: emerald carries structure and headings; cream is the resting ground; brown appears only as rule lines and binding marks.
+Restrained strategy: emerald carries structure and headings; cream is the resting ground; brown appears only as rule lines and binding marks; chestnut is the single warm accent, used in small doses.
 
 ### Primary
 
@@ -71,6 +72,12 @@ Restrained strategy: emerald carries structure and headings; cream is the restin
 - **Binding Brown** (`#6b4a31`) — rule lines and borders; never a text color or a fill. One exception: below `sm`, where the header castle mark stands alone without the site name, it is brown. From `sm` up, mark and name are both Ink Charcoal.
 - **Ink Charcoal** (`#262b26`) — body text; not pure black.
 - **Ink Charcoal, Soft** (`#4a534c`) — secondary/supporting text, tinted from the same hue as Ink Charcoal, never gray.
+
+### Accent
+
+- **Chestnut** (`#b5532f`) — the one warm accent, taken from the coat of the association's own chestnut horses and the complement of emerald. It marks the few things that should catch the eye; it never carries structure, headings or the primary action (those stay emerald). Keep it to roughly 5 to 10% of any screen.
+- **Contrast:** as text it passes only on Cream Ground (4.7:1). On Field Card Cream it reaches 4.3:1, so there only large text (24px and up) or non-text marks. As a fill it carries Cream text (4.7:1). Never place it on or against emerald (1.3 to 1.9:1): it vanishes. It is also not a second brown: it is lighter and warmer than Binding Brown and must not replace it on rules.
+- **Usage:** chestnut means "new, happening now". Today: the newest post's card in Aktuality (chestnut ground, cream text, its date in a cream pill with chestnut text) and the "Novinka" badge on a homepage service card photo (no border); that card's dashed outline stays emerald. The gallery's photo shoot card keeps its cream "Novinka" pill, because that card is emerald. Add each new use here.
 
 ### Named Rules
 

@@ -2,9 +2,13 @@
 
 import { useId, useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
-import { CurrencyCode, PaymentOptions, encode } from "bysquare/pay";
 import { renderSVG } from "uqr";
 import { TbCheck, TbCopy } from "react-icons/tb";
+import {
+  parseCustomAmount,
+  paymentPayload,
+  sanitizeAmountInput,
+} from "@/lib/donation";
 
 type Props = {
   iban: string | null;
@@ -36,25 +40,12 @@ export function DonationCard({
   const [custom, setCustom] = useState("");
   const [copied, setCopied] = useState(false);
 
-  const customAmount = Number(custom.replace(",", "."));
-  const amount =
-    preset ?? (custom && customAmount > 0 ? Math.round(customAmount * 100) / 100 : null);
+  const amount = preset ?? parseCustomAmount(custom);
 
   const qrSvg = useMemo(() => {
     if (!iban) return null;
     try {
-      const payload = encode({
-        payments: [
-          {
-            type: PaymentOptions.PaymentOrder,
-            currencyCode: CurrencyCode.EUR,
-            ...(amount ? { amount } : {}),
-            paymentNote: note,
-            beneficiary: { name: beneficiary },
-            bankAccounts: [{ iban }],
-          },
-        ],
-      });
+      const payload = paymentPayload({ iban, beneficiary, note, amount });
       return renderSVG(payload, {
         border: 2,
         blackColor: "#262b26",
@@ -77,8 +68,11 @@ export function DonationCard({
     }
   }
 
+  // `relative` keeps each chip's visually hidden radio inside the chip.
+  // Without it the radio is positioned against the page, and focusing it
+  // on a click scrolls the page to wherever it ended up.
   const chipClass =
-    "rounded-full border px-4 py-2 text-base font-semibold transition focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-emerald";
+    "relative rounded-full border px-4 py-2 text-base font-semibold transition focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-emerald";
 
   return (
     <div className="self-start rounded-xl border border-emerald-deep bg-cream p-5 text-charcoal sm:p-7">
@@ -132,7 +126,7 @@ export function DonationCard({
               autoComplete="off"
               value={custom}
               onChange={(event) => {
-                setCustom(event.target.value.replace(/[^\d.,]/g, ""));
+                setCustom(sanitizeAmountInput(event.target.value));
                 setPreset(null);
               }}
               placeholder="30"
@@ -149,7 +143,8 @@ export function DonationCard({
       <div className="mt-6 border-t border-brown/20 pt-6">
         {iban && qrSvg ? (
           <div className="grid gap-6 sm:grid-cols-[auto_1fr] sm:items-start">
-            <figure className="w-44 shrink-0">
+            {/* Full width on a phone, beside the details from sm up. */}
+            <figure className="w-full shrink-0 sm:w-44">
               <div
                 role="img"
                 aria-label={t("qrAlt", {

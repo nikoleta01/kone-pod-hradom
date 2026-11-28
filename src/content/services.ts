@@ -49,7 +49,7 @@ export const services: Service[] = [
     durationMinutes: null,
     capacity: null,
     priceEur: null,
-    photoId: 'vozenie-na-koni',
+    photoId: 'terapeuticke-jazdenie',
     bookable: false
   },
   {
@@ -59,7 +59,7 @@ export const services: Service[] = [
     durationMinutes: 60,
     capacity: null,
     priceEur: null,
-    photoId: 'deti-v-prirode',
+    photoId: 'lesna-pedagogika',
     bookable: false
   },
   {
@@ -69,18 +69,20 @@ export const services: Service[] = [
     durationMinutes: 60,
     capacity: null,
     priceEur: null,
-    photoId: 'tvorive-dielne-1',
-    extraPhotoIds: ['tvorive-dielne-2'],
+    photoId: 'tvorive-dielne-ponuka',
+    extraPhotoIds: ['tvorive-dielne-1', 'tvorive-dielne-2'],
     bookable: false
   },
   {
     id: 'senzoricke-hry',
     href: '/ponuka',
+    // From 6 months, so not a whole-year range: worded in `items.senzoricke-hry.age`.
     ageRange: null,
-    durationMinutes: null,
+    durationMinutes: 90,
     capacity: null,
     priceEur: null,
-    photoId: 'senzoricke-hry',
+    photoId: 'senzoricke-hry-ponuka',
+    extraPhotoIds: ['senzoricke-hry'],
     bookable: false
   },
   {
@@ -90,7 +92,7 @@ export const services: Service[] = [
     durationMinutes: null,
     capacity: null,
     priceEur: null,
-    photoId: null,
+    photoId: 'vozenie-na-koni',
     bookable: false
   },
   {
@@ -100,7 +102,8 @@ export const services: Service[] = [
     durationMinutes: null,
     capacity: null,
     priceEur: null,
-    photoId: 'zoznamovanie-s-konmi',
+    photoId: 'zoznamovanie-ponuka',
+    extraPhotoIds: ['zoznamovanie-s-konmi'],
     bookable: false
   },
   {
@@ -110,7 +113,7 @@ export const services: Service[] = [
     durationMinutes: null,
     capacity: null,
     priceEur: null,
-    photoId: null,
+    photoId: 'ekocentrum-ponuka',
     bookable: false
   }
 ];

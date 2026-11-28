@@ -33,6 +33,8 @@
     "heroTitle": "Kone pod hradom",
     "thesis": "Sme občianske združenie Tymián, ktoré ponúka jazdy na koňoch a relaxačné vychádzky.",
     "heroCta": "Čo u nás zažijete?",
+    "heroVideoPlay": "Prehrať video",
+    "heroVideoPause": "Pozastaviť video",
     "workshopSchedule": "Tvorivé dielne: utorok 14:00 – 15:00",
     "outdoors": "V prírode, na čerstvom vzduchu",
     "callNote": "Termín dohodneme telefonicky.",
@@ -141,40 +143,276 @@
   "services": {
     "title": "Ponuka",
     "lead": "Zážitky s koňmi a lesom počas celého roka",
-    "intro": "Programy prispôsobujeme veku a skúsenostiam skupiny. Termín si dohodneme vopred. Zavolajte nám a poradíme, čo bude vášmu dieťaťu sedieť.",
     "items": {
       "vozenie-deti": {
         "title": "Terapeutické jazdenie",
         "description": "Pokojné a bezpečné vozenie v prírode – prvý kontakt s koňom pre najmenších, vždy vedené.",
-        "short": "Prvá jazda, vždy vedená."
+        "short": "Prvá jazda, vždy vedená.",
+        "tagline": "Každé dieťa je jedinečné. Aj cesta ku koňovi môže byť jedinečná.",
+        "summary": "Kontakt s koňom môže byť pre dieťa krásnym zážitkom, ale aj príležitosťou na osobný rozvoj. Naše terapeutické jazdenie prebieha pod vedením špeciálneho pedagóga, ktorý prispôsobuje priebeh stretnutia individuálnym potrebám, možnostiam a schopnostiam každého dieťaťa.",
+        "age": "Podľa potrieb a možností dieťaťa",
+        "duration": "Individuálne podľa potrieb dieťaťa",
+        "highlights": [
+          {
+            "icon": "guide",
+            "label": "Vedie",
+            "value": "Špeciálny pedagóg"
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Prostredníctvom pokojného a bezpečného kontaktu s koňom vytvárame priestor na rozvoj dôvery, komunikácie, vnímania, sústredenia a sebadôvery. Dieťa má možnosť postupne si vytvárať vzťah ku koňovi, spoznávať jeho správanie, vnímať jeho pohyb a zažívať pocit blízkosti so zvieraťom.",
+            "Samotné jazdenie aj sprievodné aktivity sú prispôsobené konkrétnemu dieťaťu. Niektoré deti potrebujú najskôr čas na zoznámenie sa s koňom, iné sa tešia na prvé chvíle v sedle. Rešpektujeme individuálne tempo každého dieťaťa a vytvárame prostredie, v ktorom sa môže cítiť prijaté, bezpečne a príjemne.",
+            "Ku každému dieťaťu pristupujeme individuálne. Ešte pred prvým stretnutím sa rozprávame s rodičmi o jeho potrebách, možnostiach, schopnostiach a očakávaniach. Vďaka tomu dokážeme pripraviť čo najvhodnejší priebeh aktivity a vytvoriť príjemné prostredie, v ktorom sa dieťa bude cítiť dobre. Naším cieľom je, aby každé stretnutie bolo pozitívnou skúsenosťou, ktorá rešpektuje jedinečnosť dieťaťa."
+          ],
+          "listTitle": "Čo môže dieťa prostredníctvom aktivity rozvíjať?",
+          "list": [
+            "Dôveru, sebadôveru a pocit bezpečia.",
+            "Komunikáciu a sociálne zručnosti.",
+            "Sústredenie a vnímanie okolia.",
+            "Koordináciu pohybov a rovnováhu.",
+            "Schopnosť nadväzovať vzťah a rešpektovať potreby živého tvora."
+          ],
+          "closing": "Naším cieľom je, aby každé dieťa odchádzalo s úsmevom, novým zážitkom a pocitom, že niečo krásne zvládlo."
+        }
       },
       "lesna-pedagogika": {
         "title": "Lesná pedagogika",
         "description": "Objavujeme les všetkými zmyslami. Zážitky, ktoré rozvíjajú vzťah k prírode a sebadôveru.",
-        "short": "Les všetkými zmyslami."
+        "short": "Les všetkými zmyslami.",
+        "tagline": "Najlepšia učebňa je tá, v ktorej sa učíme všetkými zmyslami.",
+        "summary": "Príroda ponúka deťom nekonečné množstvo možností na poznávanie, objavovanie a učenie. Prostredníctvom lesnej pedagogiky prinášame vzdelávanie priamo do prirodzeného prostredia, kde sa deti stávajú aktívnymi objaviteľmi a poznatky získavajú vlastnou skúsenosťou.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Materské školy",
+              "Základné školy",
+              "Školské kolektívy"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Naše programy sú určené pre materské a základné školy, školské kolektívy a deti, ktoré chcú spoznávať svet okolo seba trochu inak. Využívame princípy lesnej pedagogiky, ktorá prepája environmentálne vzdelávanie, zážitkové učenie, pohyb a hru. Deti sa neučia iba počúvaním, ale predovšetkým pozorovaním, skúmaním, kladením otázok a hľadaním vlastných odpovedí.",
+            "Počas programu spoznávame stromy, rastliny, živočíchy a ich prirodzené prostredie. Odhaľujeme tajomstvá prírodných zákonitostí, skúmame vzájomné vzťahy medzi organizmami a rozprávame sa o tom, prečo je dôležité chrániť životné prostredie. Prostredníctvom tematických hier, pátracích úloh, pozorovania a praktických aktivít premieňame nové informácie na zážitky, ktoré si deti ľahšie zapamätajú.",
+            "Dôležitou súčasťou programu je aj rozvoj spolupráce, samostatnosti, tvorivosti a zodpovedného prístupu k prírode. Deti sa učia pracovať v skupine, všímať si detaily, rešpektovať živé organizmy a uvedomovať si, že aj ony sú súčasťou prírodného sveta.",
+            "Naším cieľom je, aby si deti z programu neodnášali len nové vedomosti, ale predovšetkým pozitívny vzťah k prírode a chuť ju ďalej spoznávať a chrániť."
+          ],
+          "listTitle": "Čo sa deti naučia a rozvíjajú?",
+          "list": [
+            "Spoznávanie rastlín, stromov, živočíchov a prírodných ekosystémov.",
+            "Pochopenie vzťahov a súvislostí v prírode.",
+            "Environmentálne povedomie a zodpovedný prístup k životnému prostrediu.",
+            "Pozorovacie schopnosti, logické myslenie a prirodzenú zvedavosť.",
+            "Spoluprácu, komunikáciu, samostatnosť a tvorivosť.",
+            "Schopnosť učiť sa prostredníctvom vlastných zážitkov a skúseností."
+          ],
+          "closing": "Dovoľme deťom objavovať svet priamo tam, kde sa odohráva. Pretože to, čo zažijú na vlastnej koži, si zapamätajú oveľa dlhšie."
+        }
       },
       "workshopy": {
         "title": "Tvorivé dielne",
         "description": "Tvoríme z prírodných materiálov, ktoré nájdeme okolo nás. Tvoríme, objavujeme, zažívame prírodu.",
-        "short": "Tvoríme z prírodnín."
+        "short": "Tvoríme z prírodnín.",
+        "tagline": "Keď príroda inšpiruje detskú fantáziu a z obyčajných pokladov vznikajú neobyčajné diela.",
+        "summary": "Príroda je plná farieb, tvarov, vôní a materiálov, ktoré v sebe ukrývajú nekonečné možnosti tvorenia. Na našich tvorivých dielňach dávame deťom priestor objavovať vlastnú kreativitu, rozvíjať fantáziu a premieňať prírodné poklady na originálne výtvory.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Materské školy",
+              "Základné školy",
+              "Školské kolektívy",
+              "Rodiny a deti, ktoré rady tvoria a objavujú"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Počas tvorivých stretnutí pracujeme s prírodnými materiálmi, ako sú listy, šišky, konáriky, kamienky, kvety či ďalšie prírodniny. Deti ich spoznávajú, kombinujú a využívajú pri tvorbe vlastných dekorácií, obrázkov a drobných výrobkov. Každá dielnička prináša inú tému a nové možnosti, ako sa inšpirovať okolitým prostredím.",
+            "Tvorenie nie je len o výslednom výrobku, ale predovšetkým o procese objavovania a radosti z vlastnej tvorby. Deti experimentujú s rôznymi materiálmi, farbami a štruktúrami, učia sa pracovať s vlastnými nápadmi a získavajú odvahu vytvárať niečo podľa vlastnej fantázie. Podporujeme ich samostatnosť a originalitu, pretože každý výrobok je jedinečný a odráža osobnosť svojho malého tvorcu.",
+            "Tvorivé dielne sú zároveň príležitosťou prirodzene rozvíjať jemnú motoriku, koordináciu oka a ruky, trpezlivosť a schopnosť sústrediť sa. Deti sa učia vnímať hodnotu prírodných materiálov, objavujú možnosti ich opätovného využitia a získavajú citlivejší vzťah k životnému prostrediu.",
+            "Program je vhodný pre individuálnych návštevníkov, materské školy aj školské kolektívy. Obsah tvorenia prispôsobujeme veku detí a aktuálnej téme, aby si každý účastník odniesol nielen vlastný výrobok, ale aj príjemný zážitok."
+          ],
+          "listTitle": "Čo deti prostredníctvom tvorenia rozvíjajú?",
+          "list": [
+            "Fantáziu, kreativitu a vlastné nápady.",
+            "Jemnú motoriku a koordináciu pohybov.",
+            "Trpezlivosť, sústredenie a samostatnosť.",
+            "Schopnosť experimentovať a kombinovať rôzne materiály.",
+            "Vnímanie farieb, tvarov a štruktúr.",
+            "Pozitívny vzťah k prírode a využívaniu prírodných zdrojov."
+          ],
+          "closing": "Každé dieťa je malý umelec. Stačí mu dať priestor, trochu inšpirácie a príroda sa postará o zvyšok."
+        }
       },
       "senzoricke-hry": {
         "title": "Senzorické hry",
         "description": "Hry, pri ktorých deti spoznávajú prírodu hmatom, čuchom aj sluchom.",
-        "short": "Príroda hmatom, čuchom, sluchom."
+        "short": "Príroda hmatom, čuchom, sluchom.",
+        "tagline": "Malé ručičky, bosé nožičky a veľké objavy. Svet je plný zážitkov, stačí ho začať spoznávať všetkými zmyslami.",
+        "summary": "Pre najmenšie deti je každý deň plný nových objavov. Každý dotyk, zvuk, vôňa či nový povrch prináša príležitosť spoznávať svet okolo seba. Naše senzorické hry vytvárajú priestor na prirodzené objavovanie prostredníctvom všetkých zmyslov, hravou formou, bez tlaku a s rešpektovaním individuálneho tempa každého dieťaťa.",
+        "age": "6 mesiacov až 5 rokov",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Bábätká a batoľatá s rodičmi",
+              "Deti predškolského veku",
+              "Detské skupinky",
+              "Materské školy"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Počas aktivít deti spoznávajú rôzne prírodné materiály, ich štruktúry, farby, vône a zvuky. Manipulujú s rôznymi predmetmi, presýpajú, triedia, dotýkajú sa, pozorujú a experimentujú. Prostredníctvom pripravených senzorických stanovíšť objavujú nové podnety a získavajú prvé skúsenosti s okolitým svetom.",
+            {
+              "lead": "Senzorický chodník",
+              "text": "je jednou z osobitostí nášho areálu. Deťom ponúka možnosť objavovať rôzne povrchy a materiály predovšetkým prostredníctvom chodidiel. Pri prechádzaní po jednotlivých častiach vnímajú rozdielne štruktúry, teploty a pocity. Každý krok je novým objavom, ktorý podporuje prirodzenú zvedavosť a vnímanie vlastného tela."
+            },
+            {
+              "lead": "Súčasťou senzorického objavovania je aj náš konský kamarát.",
+              "text": "Kôň sa stáva jedinečným živým senzorickým prvkom, prostredníctvom ktorého deti spoznávajú svet zvierat z úplne inej perspektívy. Pod odborným dohľadom a pri dodržaní bezpečnostných pravidiel majú možnosť koňa pohladkať, vnímať jeho teplo, srsť, vôňu a prirodzený pohyb. Deti, pre ktoré je to vhodné, si môžu v sprievode zodpovednej osoby vyskúšať aj krátke posadenie na koňa bez sedla, aby mohli bezprostredne vnímať jeho telo, teplo a jemné pohyby. Všetko prebieha pokojne, citlivo a s rešpektom k dieťaťu aj koňovi."
+            },
+            "Aktivity pripravujeme s ohľadom na vek a vývinové možnosti detí. Najmenšie deti môžu objavovať jednoduché zmyslové podnety v sprievode rodiča, staršie deti dostávajú priestor na samostatnejšie skúmanie, triedenie, porovnávanie a plnenie hravých úloh.",
+            "Senzorické hry podporujú rozvoj zmyslového vnímania, jemnej aj hrubej motoriky, koordinácie pohybov a prirodzenej zvedavosti. Zároveň deťom poskytujú príležitosť objavovať nové veci, získavať skúsenosti a zažívať radosť z vlastného poznávania."
+          ],
+          "listTitle": "Čo deti prostredníctvom aktivít rozvíjajú?",
+          "list": [
+            "Hmatové, zrakové, sluchové a čuchové vnímanie.",
+            "Vnímanie rôznych povrchov, materiálov a štruktúr.",
+            "Vnímanie tepla, pohybu a kontaktu so živým tvorom.",
+            "Jemnú a hrubú motoriku.",
+            "Koordináciu pohybov a vnímanie vlastného tela.",
+            "Prirodzenú zvedavosť, pozornosť a schopnosť skúmať.",
+            "Samostatnosť a odvahu objavovať nové podnety."
+          ],
+          "closing": "Každý dotyk je objav, každý krok nové dobrodružstvo a každé stretnutie s prírodou príležitosťou spoznať niečo nové."
+        }
       },
       "jazdenie": {
         "title": "Jazdenie na koňoch",
-        "description": "Vedené jazdenie v areáli pre začiatočníkov aj pokročilejších, vždy pod dohľadom."
+        "description": "Vedené jazdenie v areáli pre začiatočníkov aj pokročilejších, vždy pod dohľadom.",
+        "tagline": "Zažite radosť z jazdenia a objavte jedinečné spojenie človeka a koňa!",
+        "summary": "Jazdenie na koňoch je krásnou príležitosťou, ako stráviť čas aktívne, v príjemnom prostredí prírody a v spoločnosti týchto výnimočných zvierat. V našom areáli ponúkame vedené jazdenie pre deti a záujemcov, ktorí sa chcú s jazdou na koni zoznámiť alebo už majú prvé skúsenosti.",
+        "age": "Podľa skúseností, schopností a možností jazdca",
+        "duration": "Podľa typu jazdenia a individuálnej dohody",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Deti, rodiny a všetci záujemcovia o jazdenie",
+              "Začiatočníci",
+              "Pokročilejší jazdci, ktorí chcú ďalej rozvíjať svoje schopnosti"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Začiatočníci sa postupne zoznámia so základmi jazdenia, naučia sa správne sedieť v sedle, vnímať pohyb koňa a získajú prvé jazdecké skúsenosti. Tí skúsenejší majú priestor rozvíjať svoje jazdecké schopnosti, zdokonaľovať techniku a získavať väčšiu istotu pri jazdení.",
+            "Každé jazdenie prispôsobujeme skúsenostiam, schopnostiam a individuálnemu tempu jazdca. Pod dohľadom zabezpečujeme bezpečný priebeh aktivity a dbáme na správny prístup ku koňom, vzájomný rešpekt a pohodlie jazdca aj zvieraťa.",
+            "Jazdenie na koni nie je len o samotnom pohybe v sedle. Pomáha rozvíjať rovnováhu, koordináciu pohybov, správne držanie tela, sústredenie a zodpovednosť. Zároveň vytvára priestor na budovanie dôvery medzi človekom a koňom, učí trpezlivosti a rešpektu k živému tvorovi.",
+            "Či už si chcete vyskúšať svoje prvé jazdecké kroky, alebo máte s koňmi skúsenosti, u nás nájdete priestor na nové zážitky, pohyb a radosť z jazdenia."
+          ],
+          "listTitle": "Čo jazdci prostredníctvom aktivity rozvíjajú?",
+          "list": [
+            "Rovnováhu, koordináciu pohybov a stabilitu tela.",
+            "Správne držanie tela a pohybové schopnosti.",
+            "Sústredenie, pozornosť a schopnosť reagovať.",
+            "Sebadôveru, trpezlivosť a zodpovednosť.",
+            "Komunikáciu a vzájomné porozumenie medzi človekom a koňom.",
+            "Rešpekt k zvieratám a ich potrebám."
+          ],
+          "closing": "Každá jazda je novým zážitkom. Stačí prekonať prvú neistotu, nasadnúť do sedla a nechať sa viesť svetom koní."
+        }
       },
       "zoznamenie-s-konmi": {
         "title": "Zoznamovanie sa s koňmi",
         "description": "Spoznávanie koní a starostlivosť o ne v našom areáli: česanie, kŕmenie, príprava.",
-        "short": "Česanie, kŕmenie, príprava."
+        "short": "Česanie, kŕmenie, príprava.",
+        "tagline": "Kone sú výnimočné zvieratá, ktoré nás dokážu naučiť trpezlivosti, rešpektu, dôvere a vnímavosti.",
+        "summary": "Pozývame vás spoznať ich svet zblízka a objaviť, že starostlivosť o koňa prináša oveľa viac než len radosť z jeho prítomnosti. Počas stretnutia v našom areáli sa deti aj dospelí zoznámia s koňmi, ich povahou, potrebami a každodenným životom. Dozvedia sa, ako kone komunikujú, čo majú rady, čím sa živia a čo všetko potrebujú, aby sa cítili dobre.",
+        "age": "Podľa charakteru programu a individuálnych možností účastníkov",
+        "duration": "Podľa typu programu a individuálnej dohody",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Deti a rodiny",
+              "Materské školy",
+              "Základné školy",
+              "Školské kolektívy",
+              "Všetci milovníci zvierat"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Súčasťou programu je praktické spoznávanie starostlivosti o kone. Účastníci si môžu vyskúšať česanie, čistenie srsti, prípravu koňa a podľa možností aj jeho kŕmenie. Ukážeme si, ako ku koňovi správne pristupovať, ako s ním komunikovať a prečo je dôležité rešpektovať jeho prirodzené správanie.",
+            "Celé stretnutie prebieha v sprievode a pod dohľadom, s dôrazom na bezpečnosť, pokojný prístup a rešpekt k potrebám zvierat. Program je vhodný aj pre tých, ktorí zatiaľ nemajú s koňmi žiadne skúsenosti alebo si k nim len postupne hľadajú cestu.",
+            "Kontakt s koňmi prirodzene rozvíja empatiu, zodpovednosť, trpezlivosť a schopnosť vnímať potreby iných živých tvorov. Deti sa učia, že zviera nie je hračka, ale živý tvor, ktorý potrebuje našu pozornosť, starostlivosť a rešpekt."
+          ],
+          "listTitle": "Čo sa účastníci naučia a rozvíjajú?",
+          "list": [
+            "Spoznávanie koní, ich povahy a prirodzeného správania.",
+            "Základy každodennej starostlivosti o kone.",
+            "Správny a bezpečný prístup k zvieratám.",
+            "Empatiu, trpezlivosť a zodpovednosť.",
+            "Komunikáciu a budovanie vzťahu so zvieraťom.",
+            "Rešpekt k potrebám a prirodzenému správaniu živých tvorov."
+          ],
+          "closing": "Možno si od nás odnesiete len pár konských chlpov na oblečení, ale určite aj krásny zážitok a nové priateľstvo."
+        }
       },
       "ekocentrum-programy": {
         "title": "Programy v Ekocentre",
-        "description": "Environmentálne vzdelávacie programy v pripravovanom Ekocentre pri koňoch."
+        "description": "Environmentálne vzdelávacie programy v pripravovanom Ekocentre pri koňoch.",
+        "tagline": "Príroda je tou najlepšou učebňou a každý deň nám ponúka množstvo príležitostí na nové poznatky a objavy.",
+        "summary": "V našom pripravovanom Ekocentre chceme vytvoriť priestor, kde sa vzdelávanie prepája so zážitkom, praktickými skúsenosťami a priamym kontaktom s prírodou. Pripravujeme environmentálne vzdelávacie programy určené predovšetkým pre materské a základné školy, školské kolektívy, ale aj rodiny s deťmi a ďalších záujemcov o prírodu.",
+        "age": "Podľa konkrétneho vzdelávacieho programu",
+        "duration": "Podľa zamerania a rozsahu vybraného programu",
+        "note": {
+          "title": "Ekocentrum pripravujeme",
+          "body": "Už čoskoro vám predstavíme bližšie informácie o jeho programoch a možnostiach návštevy."
+        },
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Pre koho",
+            "value": [
+              "Materské školy",
+              "Základné školy",
+              "Školské kolektívy",
+              "Rodiny s deťmi",
+              "Záujemcovia o environmentálne vzdelávanie"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Prostredníctvom zážitkového učenia, tematických aktivít, hier, pozorovania a praktických ukážok budú deti spoznávať svet rastlín, zvierat, prírodných ekosystémov a vzájomných vzťahov v prírode. Priblížime im dôležitosť ochrany životného prostredia, zodpovedného využívania prírodných zdrojov a možností, ktorými môže každý z nás prispieť k zdravšej planéte.",
+            "Veľkou súčasťou našich programov bude aj prepojenie environmentálneho vzdelávania so svetom koní a životom v našom areáli. Deti tak budú môcť spoznávať prírodu v širších súvislostiach: od rastlín a ich významu až po zvieratá, ich potreby a miesto v prirodzenom prostredí.",
+            "Pri tvorbe programov kladieme dôraz na vekovú primeranosť, aktívne zapájanie detí a učenie prostredníctvom vlastných skúseností. Nechceme, aby deti iba počúvali nové informácie. Chceme, aby sa pýtali, skúmali, premýšľali, objavovali a postupne si vytvárali vlastný vzťah k prírode.",
+            "Naším cieľom je vytvoriť miesto, kde sa environmentálne vzdelávanie stáva dobrodružstvom a kde si deti uvedomia, že prírodu môžeme chrániť len vtedy, keď ju poznáme a rozumieme jej."
+          ],
+          "listTitle": "Čo budú deti spoznávať a rozvíjať?",
+          "list": [
+            "Poznávanie rastlín, živočíchov a prírodných ekosystémov.",
+            "Pochopenie vzájomných vzťahov a súvislostí v prírode.",
+            "Environmentálne povedomie a zodpovedný prístup k životnému prostrediu.",
+            "Význam ochrany prírodných zdrojov a biodiverzity.",
+            "Pozorovacie schopnosti, kritické myslenie a prirodzenú zvedavosť.",
+            "Spoluprácu, samostatnosť a schopnosť učiť sa prostredníctvom zážitkov."
+          ],
+          "closing": "Veríme, že deti, ktoré prírodu spoznávajú a rozumejú jej, ju budú chcieť aj chrániť."
+        }
       }
     },
     "ageLabel": "Vek",
@@ -186,12 +424,12 @@
     "capacityValue": "do {count} osôb",
     "termsPending": "Trvanie, kapacitu aj cenu dohodneme telefonicky.",
     "photoPending": "Fotografiu doplníme",
-    "priceOnRequest": "Cena na vyžiadanie"
+    "readMore": "Čítať viac",
+    "readLess": "Skryť"
   },
   "ekovan": {
     "title": "Ekovan – Ekocentrum pri koňoch",
-    "lead": "Priestor, ktorý spojí kontakt s koňmi, environmentálnu výchovu a oddych v prírode.",
-    "body": "Cieľom projektu je vytvoriť miesto pre rodiny s deťmi, školy aj turistov, kde si budú môcť užiť autentický kontakt s prírodou a zvieratami.",
+    "lead": "Priestor pre rodiny s deťmi, školy aj turistov, ktorý spojí kontakt s koňmi, environmentálnu výchovu a oddych v prírode.",
     "partsTitle": "Čo v Ekovane vznikne",
     "parts": {
       "maringotka": {
@@ -228,7 +466,28 @@
       }
     },
     "statusTitle": "Stav projektu",
-    "statusBody": "Projekt je vo výstavbe. O jednotlivých fázach informujeme na našich sociálnych sieťach."
+    "statusBody": "Projekt je vo výstavbe. O jednotlivých fázach informujeme na našich <fbLink>sociálnych sieťach</fbLink>.",
+    "updatesPostLink": "Celý príspevok na Facebooku",
+    "updates": {
+      "blizi-sa-finale": {
+        "title": "Ekovan sa blíži do finále",
+        "body": "Pribudli dôležité časti nášho zázemia a čoraz jasnejšie sa črtá miesto, ktoré chceme vytvoriť pre deti, rodiny, prírodu a, samozrejme, naše kone. Ešte nás čaká niekoľko posledných krokov a dolaďovaní, ale už teraz sa tešíme, keď vám budeme môcť ukázať výsledok celej tejto práce.",
+        "imageAlt": {
+          "0": "Areál Ekovanu z dronu na jeseň: piesková jazdiareň s dreveným oplotením, vedľa nej dve tmavé kontajnerové stavby s drevenou terasou, vyvýšené záhony a okolo pasienky a les.",
+          "1": "Nová piesková jazdiareň s hnedým dreveným oplotením, za ňou tmavé kontajnerové stavby a jesenné stromy, nad nimi na kopci hrad Krásna Hôrka pod modrou oblohou."
+        }
+      },
+      "start-projektu": {
+        "title": "Odštartovali sme Ekovan",
+        "body": "S veľkou radosťou oznamujeme, že sme oficiálne odštartovali realizáciu projektu Ekovan – Ekocentrum pri koňoch, ktorý bol spolufinancovaný Košickým samosprávnym krajom z programu Terra Incognita. V Krásnohorskom Podhradí tak vznikne nové prírodné ekocentrum, ktoré spojí kontakt s koňmi, environmentálne vzdelávanie, tvorivé workshopy a oddych v prírode. Prinesie nový priestor pre rodiny s deťmi, školy, turistov aj miestnu komunitu. Ďakujeme za podporu a tešíme sa, že sa s vami o tento jedinečný priestor čoskoro podelíme.",
+        "imageAlt": {
+          "0": "Pripravená plocha budúceho areálu z dronu v lete: zrovnaná hlinená plocha so stĺpom elektrického vedenia, vedľa poľná cesta a stromy, v diaľke obec a hrad Krásna Hôrka. V rohu pás s logami Košického samosprávneho kraja a Košice región a textom: Projekt bol spolufinancovaný Košickým samosprávnym krajom z programu Terra Incognita.",
+          "1": "Rozrytá hlinená plocha zo zeme, za ňou bager, zelené stromy a hory pod modrou oblohou s oblakmi.",
+          "2": "Vizualizácia hotového areálu: dievčatko v prilbe na koni, ktorého vedie lektorka po pieskovej jazdiarni s dreveným oplotením, za ňou drevené kontajnerové stavby, záhony a stromy, nad nimi hrad Krásna Hôrka.",
+          "3": "Plán areálu zhora: piesková jazdiareň, dve stavby s terasou a stolmi, od nich chodník k bylinkovým záhonom a lavičkám, po okraji rad stromov."
+        }
+      }
+    }
   },
   "gallery": {
     "title": "Galéria",
@@ -238,6 +497,12 @@
     "previous": "Predchádzajúca fotografia",
     "next": "Ďalšia fotografia",
     "counter": "{current} / {total}",
+    "seasons": {
+      "spring": "Jar",
+      "summer": "Leto",
+      "autumn": "Jeseň",
+      "winter": "Zima"
+    },
     "photos": {
       "zima-pod-hradom": "Dva vraníky v zasneženom výbehu, nad nimi Krásnohorský hrad.",
       "deti-v-prirode": "Deti na deke v tráve, jedno z nich drží na dlani chrobáka.",
@@ -249,7 +514,13 @@
       "tvorive-dielne-2": "Deti s rodičmi za stolom pod holým nebom tlačia farbou ovocie na papier.",
       "fotenie-s-konmi": "Dievčatko v rifľovej bunde leží na chrbte pasúceho sa gaštanového koňa a usmieva sa.",
       "carousel-left": "Dieťa v bielej prilbe na tmavom koni pod drevenou žrďou ohrady, proti večernej oblohe.",
-      "carousel-right": "Jazdec v bielej prilbe cvála na tmavom koni po jazdiarni pri západe slnka."
+      "carousel-right": "Jazdec v bielej prilbe cvála na tmavom koni po jazdiarni pri západe slnka.",
+      "terapeuticke-jazdenie": "Žena vedľa gaštanového koňa a dievčatko v sedle dvíhajú nad hlavu farebné kruhy.",
+      "lesna-pedagogika": "Deti sedia na balíkoch slamy okolo dreveného stola v prírode, lektorka im niečo vysvetľuje a v popredí stojí gaštanový kôň.",
+      "tvorive-dielne-ponuka": "Deti s dospelými sedia na slame okolo stola z paliet, maľujú na papier a tvoria z konárikov a kvetov zlatobyle.",
+      "senzoricke-hry-ponuka": "Deti sedia s lektorkou na kvetovanej deke v tráve, v strede stoja misky s kukuricou, slnečnicovými semienkami a obilím na hmatové skúmanie.",
+      "zoznamovanie-ponuka": "Dievčatko s copom kefuje gaštanového koňa pri drevenej ohrade, okolo stoja rodičia s deťmi.",
+      "ekocentrum-ponuka": "Dve deti v ružových bundách pri stole z paliet s vyrezanými tekvicami, korálkami, fixkami a ďalšími pomôckami na tvorenie."
     }
   },
   "contact": {
@@ -262,9 +533,7 @@
     "phonePending": "Telefónne číslo doplníme",
     "addressLabel": "Adresa",
     "addressValue": "Krásnohorské Podhradie, Slovensko",
-    "socialLabel": "Sociálne siete",
-    "orgTitle": "Prevádzkovateľ",
-    "orgName": "OZ Tymián – kone pod hradom"
+    "socialLabel": "Sociálne siete"
   },
   "footer": {
     "tagline": "Zážitky s koňmi a lesná pedagogika v Krásnohorskom Podhradí.",

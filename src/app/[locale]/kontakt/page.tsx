@@ -2,7 +2,8 @@ import type {Metadata, ResolvingMetadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import type {Locale} from '@/i18n/routing';
 import {PageHeader} from '@/components/page-header';
-import {site, addressLine, telHref} from '@/content/site';
+import {MapEmbed} from '@/components/home/map-embed';
+import {site, addressLine, mapEmbedSrc, telHref} from '@/content/site';
 import {buildMetadata} from '@/lib/metadata';
 
 type Props = {params: Promise<{locale: Locale}>};
@@ -20,6 +21,7 @@ export default async function ContactPage({params}: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations('contact');
+  const tHome = await getTranslations('home');
   const tel = telHref();
 
   return (
@@ -105,12 +107,19 @@ export default async function ContactPage({params}: Props) {
             </dl>
           </div>
 
-          <aside className="rounded-xl border border-brown bg-card/30 p-7">
-            <h2 className="font-serif text-xl text-charcoal">{t('orgTitle')}</h2>
-            <p className="mt-2 text-charcoal-soft">{t('orgName')}</p>
-            <p className="mt-1 text-charcoal-soft">{addressLine()}</p>
-            {/* TODO: add IČO / DIČ and an embedded map once we have them. */}
-          </aside>
+          {/*
+            A fixed height, not stretched to the text column: that column
+            changes height as the web fonts load, and the map would have to
+            redraw for it.
+          */}
+          <div className="isolate overflow-hidden rounded-xl border border-brown bg-card md:self-start">
+            <MapEmbed
+              src={mapEmbedSrc()}
+              title={tHome('visitMapTitle')}
+              unlockLabel={tHome('visitMapUnlock')}
+              className="h-80 md:h-96"
+            />
+          </div>
         </div>
       </section>
     </>

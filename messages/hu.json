@@ -33,6 +33,8 @@
     "heroTitle": "Lovak a vár alatt",
     "thesis": "A Tymián polgári társulás vagyunk, lovaglást és pihentető sétákat kínálunk.",
     "heroCta": "Mit élhetnek át nálunk?",
+    "heroVideoPlay": "Videó lejátszása",
+    "heroVideoPause": "Videó szüneteltetése",
     "workshopSchedule": "Kézműves foglalkozás: kedd 14:00 – 15:00",
     "outdoors": "A szabadban, friss levegőn",
     "callNote": "Az időpontot telefonon egyeztetjük.",
@@ -141,40 +143,276 @@
   "services": {
     "title": "Kínálat",
     "lead": "Élmények lovakkal és erdővel egész évben",
-    "intro": "A programokat a csoport korához és tapasztalatához igazítjuk. Az időpontot előre egyeztetjük. Hívjon minket, és tanácsot adunk, mi illik a gyermekéhez.",
     "items": {
       "vozenie-deti": {
         "title": "Terápiás lovaglás",
         "description": "Nyugodt és biztonságos lovagoltatás a természetben – az első találkozás a lóval a legkisebbeknek, mindig vezetve.",
-        "short": "Első lovaglás, mindig vezetve."
+        "short": "Első lovaglás, mindig vezetve.",
+        "tagline": "Minden gyermek egyedi. A lóhoz vezető út is lehet egyedi.",
+        "summary": "A lóval való kapcsolat szép élmény lehet egy gyermek számára, de a személyes fejlődés lehetősége is. Terápiás lovaglásunkat gyógypedagógus vezeti, aki a foglalkozás menetét minden gyermek egyéni szükségleteihez, lehetőségeihez és képességeihez igazítja.",
+        "age": "A gyermek szükségletei szerint",
+        "duration": "Egyénileg, a gyermek igényei szerint",
+        "highlights": [
+          {
+            "icon": "guide",
+            "label": "Vezeti",
+            "value": "Gyógypedagógus"
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "A lóval való nyugodt és biztonságos kapcsolat révén teret teremtünk a bizalom, a kommunikáció, az érzékelés, a koncentráció és az önbizalom fejlődésének. A gyermek fokozatosan kapcsolatot építhet ki a lóval, megismerheti a viselkedését, érzékelheti a mozgását, és megtapasztalhatja az állat közelségét.",
+            "Maga a lovaglás és a kísérő tevékenységek is az adott gyermekhez igazodnak. Néhány gyermeknek először időre van szüksége, hogy megismerkedjen a lóval, mások már az első nyeregben töltött pillanatokat várják. Tiszteletben tartjuk minden gyermek saját tempóját, és olyan környezetet teremtünk, amelyben elfogadva, biztonságban és jól érezheti magát.",
+            "Minden gyermekhez egyénileg közelítünk. Már az első találkozás előtt beszélgetünk a szülőkkel a gyermek szükségleteiről, lehetőségeiről, képességeiről és elvárásairól. Így a lehető legmegfelelőbb foglalkozást készíthetjük elő, kellemes környezetben, ahol a gyermek jól fogja érezni magát. Célunk, hogy minden találkozás pozitív élmény legyen, amely tiszteletben tartja a gyermek egyediségét."
+          ],
+          "listTitle": "Mit fejleszthet a gyermek a foglalkozás során?",
+          "list": [
+            "A bizalmat, az önbizalmat és a biztonságérzetet.",
+            "A kommunikációt és a szociális készségeket.",
+            "A koncentrációt és a környezet érzékelését.",
+            "A mozgáskoordinációt és az egyensúlyt.",
+            "A kapcsolatteremtés képességét és egy élőlény szükségleteinek tiszteletben tartását."
+          ],
+          "closing": "Célunk, hogy minden gyermek mosollyal, új élménnyel és azzal az érzéssel távozzon, hogy valami szépet sikerült véghezvinnie."
+        }
       },
       "lesna-pedagogika": {
         "title": "Erdőpedagógia",
         "description": "Minden érzékünkkel felfedezzük az erdőt. Élmények, amelyek fejlesztik a természethez fűződő viszonyt és az önbizalmat.",
-        "short": "Az erdő minden érzékkel."
+        "short": "Az erdő minden érzékkel.",
+        "tagline": "A legjobb tanterem az, ahol minden érzékszervünkkel tanulunk.",
+        "summary": "A természet végtelen lehetőséget kínál a gyerekeknek a megismerésre, a felfedezésre és a tanulásra. Az erdőpedagógia segítségével a tanulást közvetlenül a természetes környezetbe visszük, ahol a gyerekek aktív felfedezőkké válnak, és saját tapasztalataik révén szereznek ismereteket.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Óvodák",
+              "Általános iskolák",
+              "Iskolai csoportok"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Programjainkat óvodáknak és általános iskoláknak, iskolai csoportoknak és olyan gyerekeknek szánjuk, akik kicsit másképp szeretnék megismerni a körülöttük lévő világot. Az erdőpedagógia elveire építünk, amely összekapcsolja a környezeti nevelést, az élménypedagógiát, a mozgást és a játékot. A gyerekek nemcsak hallgatással tanulnak, hanem mindenekelőtt megfigyeléssel, vizsgálódással, kérdezéssel és saját válaszaik keresésével.",
+            "A program során megismerjük a fákat, a növényeket, az állatokat és természetes élőhelyüket. Feltárjuk a természet törvényszerűségeinek titkait, vizsgáljuk az élőlények közötti kapcsolatokat, és beszélgetünk arról, miért fontos védeni a környezetet. Tematikus játékokkal, keresőfeladatokkal, megfigyeléssel és gyakorlati tevékenységekkel az új információkat olyan élményekké alakítjuk, amelyeket a gyerekek könnyebben megjegyeznek.",
+            "A program fontos része az együttműködés, az önállóság, a kreativitás és a természethez való felelős hozzáállás fejlesztése is. A gyerekek megtanulnak csoportban dolgozni, észrevenni a részleteket, tisztelni az élőlényeket, és ráébredni, hogy ők is a természet részei.",
+            "Célunk, hogy a gyerekek ne csak új ismereteket vigyenek haza a programról, hanem mindenekelőtt pozitív kapcsolatot a természettel, és kedvet ahhoz, hogy tovább ismerjék és védjék."
+          ],
+          "listTitle": "Mit tanulnak és fejlesztenek a gyerekek?",
+          "list": [
+            "A növények, fák, állatok és természetes ökoszisztémák megismerését.",
+            "A természetben lévő kapcsolatok és összefüggések megértését.",
+            "A környezettudatosságot és a környezethez való felelős hozzáállást.",
+            "A megfigyelőképességet, a logikus gondolkodást és a természetes kíváncsiságot.",
+            "Az együttműködést, a kommunikációt, az önállóságot és a kreativitást.",
+            "A saját élményeken és tapasztalatokon keresztüli tanulás képességét."
+          ],
+          "closing": "Hagyjuk, hogy a gyerekek ott fedezzék fel a világot, ahol az történik. Mert amit a saját bőrükön tapasztalnak meg, azt sokkal tovább megjegyzik."
+        }
       },
       "workshopy": {
         "title": "Kézműves foglalkozások",
         "description": "Természetes anyagokból alkotunk, amelyeket magunk körül találunk. Alkotunk, felfedezünk, átéljük a természetet.",
-        "short": "Alkotás természetes anyagokból."
+        "short": "Alkotás természetes anyagokból.",
+        "tagline": "Amikor a természet megihleti a gyermeki fantáziát, és hétköznapi kincsekből különleges alkotások születnek.",
+        "summary": "A természet tele van színekkel, formákkal, illatokkal és anyagokkal, amelyekben az alkotás végtelen lehetősége rejlik. Kézműves foglalkozásainkon teret adunk a gyerekeknek, hogy felfedezzék saját kreativitásukat, fejlesszék fantáziájukat, és a természet kincseit egyedi alkotásokká formálják.",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Óvodák",
+              "Általános iskolák",
+              "Iskolai csoportok",
+              "Családok és gyerekek, akik szeretnek alkotni és felfedezni"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Az alkotó találkozások során természetes anyagokkal dolgozunk, például levelekkel, tobozokkal, gallyakkal, kavicsokkal, virágokkal és más természetes kincsekkel. A gyerekek megismerik, kombinálják és felhasználják őket saját díszeik, képeik és apró tárgyaik elkészítéséhez. Minden foglalkozás más témát és új lehetőségeket hoz arra, hogyan meríthetünk ihletet a környezetünkből.",
+            "Az alkotás nemcsak a kész tárgyról szól, hanem mindenekelőtt a felfedezés folyamatáról és a saját alkotás öröméről. A gyerekek különböző anyagokkal, színekkel és felületekkel kísérleteznek, megtanulnak saját ötleteikkel dolgozni, és bátorságot szereznek ahhoz, hogy a saját fantáziájuk szerint alkossanak. Támogatjuk önállóságukat és eredetiségüket, mert minden alkotás egyedi, és tükrözi kis alkotója személyiségét.",
+            "A kézműves foglalkozások egyúttal természetes lehetőséget adnak a finommotorika, a szem és kéz koordinációja, a türelem és a koncentráció fejlesztésére. A gyerekek megtanulják értékelni a természetes anyagokat, felfedezik újrahasznosításuk lehetőségeit, és érzékenyebb kapcsolatot alakítanak ki a környezettel.",
+            "A program egyéni látogatóknak, óvodáknak és iskolai csoportoknak egyaránt ajánlott. Az alkotás tartalmát a gyerekek életkorához és az aktuális témához igazítjuk, hogy minden résztvevő ne csak saját alkotását, hanem egy kellemes élményt is hazavigyen."
+          ],
+          "listTitle": "Mit fejlesztenek a gyerekek az alkotás során?",
+          "list": [
+            "A fantáziát, a kreativitást és a saját ötleteket.",
+            "A finommotorikát és a mozgáskoordinációt.",
+            "A türelmet, a koncentrációt és az önállóságot.",
+            "A kísérletezés és a különböző anyagok kombinálásának képességét.",
+            "A színek, formák és felületek érzékelését.",
+            "A természethez és a természeti erőforrások használatához fűződő pozitív viszonyt."
+          ],
+          "closing": "Minden gyermek egy kis művész. Csak teret kell adni neki, egy kis ihletet, a többiről pedig gondoskodik a természet."
+        }
       },
       "senzoricke-hry": {
         "title": "Érzékszervi játékok",
         "description": "Játékok, amelyekben a gyerekek tapintással, szaglással és hallással ismerik meg a természetet.",
-        "short": "Tapintás, szaglás, hallás."
+        "short": "Tapintás, szaglás, hallás.",
+        "tagline": "Kis kezek, mezítlábas talpak és nagy felfedezések. A világ tele van élményekkel, csak el kell kezdeni minden érzékünkkel megismerni.",
+        "summary": "A legkisebbek számára minden nap tele van új felfedezésekkel. Minden érintés, hang, illat vagy új felület lehetőséget ad arra, hogy megismerjék a körülöttük lévő világot. Érzékszervi játékaink teret adnak a minden érzékszervvel történő természetes felfedezésnek, játékos formában, nyomás nélkül, minden gyermek egyéni tempóját tiszteletben tartva.",
+        "age": "6 hónapos kortól 5 éves korig",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Babák és kisgyerekek szüleikkel",
+              "Óvodáskorú gyerekek",
+              "Gyerekcsoportok",
+              "Óvodák"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "A foglalkozások során a gyerekek különféle természetes anyagokat, azok felületét, színét, illatát és hangját ismerik meg. Különböző tárgyakkal foglalkoznak, öntögetnek, válogatnak, tapintanak, megfigyelnek és kísérleteznek. Az előkészített érzékszervi állomásokon új ingereket fedeznek fel, és első tapasztalataikat szerzik a körülöttük lévő világról.",
+            {
+              "lead": "Az érzékszervi ösvény",
+              "text": "területünk egyik különlegessége. Lehetőséget ad a gyerekeknek, hogy különböző felületeket és anyagokat elsősorban a talpukkal fedezzenek fel. Az egyes szakaszokon áthaladva eltérő felületeket, hőmérsékleteket és érzéseket tapasztalnak meg. Minden lépés új felfedezés, amely támogatja a természetes kíváncsiságot és a saját test érzékelését."
+            },
+            {
+              "lead": "Az érzékszervi felfedezés része a mi lovas barátunk is.",
+              "text": "A ló egyedülálló, élő érzékszervi elemmé válik, amelyen keresztül a gyerekek egészen más nézőpontból ismerik meg az állatok világát. Szakmai felügyelet mellett és a biztonsági szabályok betartásával megsimogathatják a lovat, érezhetik a melegét, a szőrét, az illatát és természetes mozgását. Azok a gyerekek, akiknek ez megfelelő, felelős személy kíséretében rövid ideig nyereg nélkül is ülhetnek a lovon, hogy közvetlenül érezzék a testét, melegét és finom mozdulatait. Minden nyugodtan, érzékenyen, a gyermek és a ló iránti tisztelettel zajlik."
+            },
+            "A foglalkozásokat a gyerekek életkorát és fejlődési lehetőségeit figyelembe véve készítjük elő. A legkisebbek szülői kísérettel fedezhetnek fel egyszerű érzékszervi ingereket, a nagyobbak pedig teret kapnak az önállóbb vizsgálódásra, válogatásra, összehasonlításra és játékos feladatok megoldására.",
+            "Az érzékszervi játékok támogatják az érzékelés, a finom- és nagymozgás, a mozgáskoordináció és a természetes kíváncsiság fejlődését. Emellett lehetőséget adnak a gyerekeknek, hogy új dolgokat fedezzenek fel, tapasztalatokat szerezzenek, és átéljék a saját felfedezés örömét."
+          ],
+          "listTitle": "Mit fejlesztenek a gyerekek a foglalkozások során?",
+          "list": [
+            "A tapintást, a látást, a hallást és a szaglást.",
+            "A különböző felületek, anyagok és textúrák érzékelését.",
+            "A meleg, a mozgás és egy élőlénnyel való kapcsolat érzékelését.",
+            "A finom- és nagymozgást.",
+            "A mozgáskoordinációt és a saját test érzékelését.",
+            "A természetes kíváncsiságot, a figyelmet és a felfedezés képességét.",
+            "Az önállóságot és a bátorságot új ingerek felfedezéséhez."
+          ],
+          "closing": "Minden érintés felfedezés, minden lépés új kaland, és minden találkozás a természettel lehetőség arra, hogy valami újat ismerjünk meg."
+        }
       },
       "jazdenie": {
         "title": "Lovaglás",
-        "description": "Vezetett lovaglás a területen kezdőknek és haladóknak, mindig felügyelet mellett."
+        "description": "Vezetett lovaglás a területen kezdőknek és haladóknak, mindig felügyelet mellett.",
+        "tagline": "Élje át a lovaglás örömét, és fedezze fel az ember és a ló különleges kapcsolatát!",
+        "summary": "A lovaglás remek lehetőség arra, hogy aktívan töltsük az időt, kellemes természeti környezetben és ezeknek a különleges állatoknak a társaságában. Területünkön vezetett lovaglást kínálunk gyerekeknek és mindazoknak, akik most ismerkednének a lovaglással, vagy már van némi tapasztalatuk.",
+        "age": "A lovas tapasztalata, képességei és lehetőségei szerint",
+        "duration": "A lovaglás típusától és egyéni megállapodástól függően",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Gyerekek, családok és mindenki, akit érdekel a lovaglás",
+              "Kezdők",
+              "Haladóbb lovasok, akik tovább fejlődnének"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "A kezdők fokozatosan megismerkednek a lovaglás alapjaival, megtanulnak helyesen ülni a nyeregben, érzékelni a ló mozgását, és megszerzik első lovas tapasztalataikat. A tapasztaltabbaknak lehetőségük van fejleszteni lovastudásukat, csiszolni technikájukat és nagyobb magabiztosságot szerezni.",
+            "Minden lovaglást a lovas tapasztalatához, képességeihez és egyéni tempójához igazítunk. Felügyelet mellett gondoskodunk a foglalkozás biztonságos lebonyolításáról, és ügyelünk a lovakkal való helyes bánásmódra, a kölcsönös tiszteletre, valamint a lovas és az állat kényelmére.",
+            "A lovaglás nem csupán a nyeregben való mozgásról szól. Segít fejleszteni az egyensúlyt, a mozgáskoordinációt, a helyes testtartást, a koncentrációt és a felelősségérzetet. Emellett teret ad a bizalom kiépítésének ember és ló között, türelemre és az élőlények tiszteletére tanít.",
+            "Akár az első lovas lépéseit tenné meg, akár már van tapasztalata a lovakkal, nálunk teret talál új élményekre, mozgásra és a lovaglás örömére."
+          ],
+          "listTitle": "Mit fejlesztenek a lovasok a foglalkozás során?",
+          "list": [
+            "Az egyensúlyt, a mozgáskoordinációt és a test stabilitását.",
+            "A helyes testtartást és a mozgásos képességeket.",
+            "A koncentrációt, a figyelmet és a reakcióképességet.",
+            "Az önbizalmat, a türelmet és a felelősségérzetet.",
+            "Az ember és a ló közötti kommunikációt és kölcsönös megértést.",
+            "Az állatok és szükségleteik tiszteletét."
+          ],
+          "closing": "Minden lovaglás új élmény. Csak le kell győzni az első bizonytalanságot, nyeregbe szállni, és hagyni, hogy a lovak világa vezessen."
+        }
       },
       "zoznamenie-s-konmi": {
         "title": "Ismerkedés a lovakkal",
         "description": "A lovak megismerése és gondozása a területünkön: kefélés, etetés, felkészítés.",
-        "short": "Kefélés, etetés, felkészítés."
+        "short": "Kefélés, etetés, felkészítés.",
+        "tagline": "A lovak különleges állatok, amelyek türelemre, tiszteletre, bizalomra és érzékenységre taníthatnak bennünket.",
+        "summary": "Meghívjuk Önöket, hogy közelről ismerjék meg világukat, és fedezzék fel, hogy a ló gondozása sokkal többet ad, mint pusztán a jelenlétének örömét. A területünkön tett látogatás során gyerekek és felnőttek egyaránt megismerkednek a lovakkal, természetükkel, szükségleteikkel és mindennapi életükkel. Megtudják, hogyan kommunikálnak a lovak, mit szeretnek, mit esznek, és mi mindenre van szükségük ahhoz, hogy jól érezzék magukat.",
+        "age": "A program jellegétől és a résztvevők egyéni lehetőségeitől függően",
+        "duration": "A program típusától és egyéni megállapodástól függően",
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Gyerekek és családok",
+              "Óvodák",
+              "Általános iskolák",
+              "Iskolai csoportok",
+              "Minden állatbarát"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "A program része a lovak gondozásának gyakorlati megismerése. A résztvevők kipróbálhatják a kefélést, a szőrzet tisztítását, a ló felkészítését és lehetőség szerint az etetését is. Megmutatjuk, hogyan kell helyesen megközelíteni a lovat, hogyan kommunikáljunk vele, és miért fontos tiszteletben tartani természetes viselkedését.",
+            "Az egész látogatás kísérettel és felügyelet mellett zajlik, a biztonságra, a nyugodt hozzáállásra és az állatok szükségleteinek tiszteletben tartására helyezve a hangsúlyt. A program azoknak is ajánlott, akiknek még nincs tapasztalatuk a lovakkal, vagy csak fokozatosan találják meg hozzájuk az utat.",
+            "A lovakkal való kapcsolat természetes módon fejleszti az empátiát, a felelősségérzetet, a türelmet és más élőlények szükségleteinek érzékelését. A gyerekek megtanulják, hogy az állat nem játék, hanem élőlény, amelynek szüksége van a figyelmünkre, gondoskodásunkra és tiszteletünkre."
+          ],
+          "listTitle": "Mit tanulnak és fejlesztenek a résztvevők?",
+          "list": [
+            "A lovak, természetük és természetes viselkedésük megismerését.",
+            "A lovak mindennapi gondozásának alapjait.",
+            "Az állatokhoz való helyes és biztonságos hozzáállást.",
+            "Az empátiát, a türelmet és a felelősségérzetet.",
+            "A kommunikációt és az állattal való kapcsolat kiépítését.",
+            "Az élőlények szükségleteinek és természetes viselkedésének tiszteletét."
+          ],
+          "closing": "Lehet, hogy csak néhány lószőrt visz haza a ruháján, de biztosan egy szép élményt és egy új barátságot is."
+        }
       },
       "ekocentrum-programy": {
         "title": "Programok az Ökocentrumban",
-        "description": "Környezeti nevelési programok a készülő Ökocentrumban a lovaknál."
+        "description": "Környezeti nevelési programok a készülő Ökocentrumban a lovaknál.",
+        "tagline": "A természet a legjobb tanterem, és minden nap rengeteg lehetőséget kínál új ismeretekre és felfedezésekre.",
+        "summary": "Készülő Ökocentrumunkban olyan teret szeretnénk létrehozni, ahol a tanulás összekapcsolódik az élménnyel, a gyakorlati tapasztalattal és a természettel való közvetlen kapcsolattal. Környezeti nevelési programokat készítünk elsősorban óvodáknak és általános iskoláknak, iskolai csoportoknak, de gyerekes családoknak és más természetkedvelőknek is.",
+        "age": "Az adott oktatási programtól függően",
+        "duration": "A választott program témájától és terjedelmétől függően",
+        "note": {
+          "title": "Az Ökocentrum előkészítés alatt áll",
+          "body": "Hamarosan részletesebben bemutatjuk programjait és a látogatás lehetőségeit."
+        },
+        "highlights": [
+          {
+            "icon": "audience",
+            "label": "Kinek szól",
+            "value": [
+              "Óvodák",
+              "Általános iskolák",
+              "Iskolai csoportok",
+              "Gyerekes családok",
+              "A környezeti nevelés iránt érdeklődők"
+            ]
+          }
+        ],
+        "details": {
+          "paragraphs": [
+            "Élménypedagógia, tematikus foglalkozások, játékok, megfigyelés és gyakorlati bemutatók révén a gyerekek megismerik a növények, az állatok és a természetes ökoszisztémák világát, valamint a természetben lévő kölcsönös kapcsolatokat. Megmutatjuk nekik, miért fontos a környezet védelme és a természeti erőforrások felelős használata, és hogyan járulhat hozzá mindannyiunk egy egészségesebb bolygóhoz.",
+            "Programjaink fontos része lesz a környezeti nevelés összekapcsolása a lovak világával és a területünkön zajló élettel. Így a gyerekek tágabb összefüggésekben ismerhetik meg a természetet: a növényektől és jelentőségüktől egészen az állatokig, szükségleteikig és természetes környezetükben elfoglalt helyükig.",
+            "A programok kidolgozásakor hangsúlyt fektetünk az életkornak megfelelő tartalomra, a gyerekek aktív bevonására és a saját tapasztalaton keresztüli tanulásra. Nem szeretnénk, ha a gyerekek csak hallgatnák az új információkat. Azt szeretnénk, hogy kérdezzenek, vizsgálódjanak, gondolkodjanak, felfedezzenek, és fokozatosan kialakítsák saját kapcsolatukat a természettel.",
+            "Célunk egy olyan hely létrehozása, ahol a környezeti nevelés kalanddá válik, és ahol a gyerekek ráébrednek, hogy a természetet csak akkor védhetjük meg, ha ismerjük és megértjük."
+          ],
+          "listTitle": "Mit ismernek meg és fejlesztenek a gyerekek?",
+          "list": [
+            "A növények, állatok és természetes ökoszisztémák megismerését.",
+            "A természetben lévő kölcsönös kapcsolatok és összefüggések megértését.",
+            "A környezettudatosságot és a környezethez való felelős hozzáállást.",
+            "A természeti erőforrások és a biológiai sokféleség védelmének jelentőségét.",
+            "A megfigyelőképességet, a kritikus gondolkodást és a természetes kíváncsiságot.",
+            "Az együttműködést, az önállóságot és az élményeken keresztüli tanulás képességét."
+          ],
+          "closing": "Hisszük, hogy azok a gyerekek, akik megismerik és megértik a természetet, védeni is akarják majd."
+        }
       }
     },
     "ageLabel": "Kor",
@@ -186,12 +424,12 @@
     "capacityValue": "legfeljebb {count} fő",
     "termsPending": "Az időtartamot, a létszámot és az árat telefonon egyeztetjük.",
     "photoPending": "A fényképet pótoljuk",
-    "priceOnRequest": "Ár egyeztetés szerint"
+    "readMore": "Tovább olvasom",
+    "readLess": "Kevesebb"
   },
   "ekovan": {
     "title": "Ekovan – Ökocentrum a lovaknál",
-    "lead": "Tér, amely összeköti a lovakkal való kapcsolatot, a környezeti nevelést és a természetben való pihenést.",
-    "body": "A projekt célja olyan hely létrehozása gyerekes családok, iskolák és turisták számára, ahol valódi kapcsolatba kerülhetnek a természettel és az állatokkal.",
+    "lead": "Tér gyerekes családoknak, iskoláknak és turistáknak, amely összeköti a lovakkal való kapcsolatot, a környezeti nevelést és a természetben való pihenést.",
     "partsTitle": "Mi épül az Ekovanban",
     "parts": {
       "maringotka": {
@@ -228,7 +466,28 @@
       }
     },
     "statusTitle": "A projekt állása",
-    "statusBody": "A projekt épül. Az egyes szakaszokról a közösségi oldalainkon tájékoztatunk."
+    "statusBody": "A projekt épül. Az egyes szakaszokról a <fbLink>közösségi oldalainkon</fbLink> tájékoztatunk.",
+    "updatesPostLink": "A teljes bejegyzés a Facebookon",
+    "updates": {
+      "blizi-sa-finale": {
+        "title": "Az Ekovan a célegyenesbe ért",
+        "body": "Elkészültek létesítményeink fontos részei, és egyre világosabban kirajzolódik az a hely, amelyet a gyerekeknek, a családoknak, a természetnek és persze a lovainknak szeretnénk megteremteni. Még hátravan néhány utolsó lépés és simítás, de már most várjuk, hogy megmutathassuk nektek ennek a munkának az eredményét.",
+        "imageAlt": {
+          "0": "Az Ekovan területe drónról ősszel: homokos lovaglópálya fa kerítéssel, mellette két sötét konténerépület fa terasszal, magaságyások, körülötte legelők és erdő.",
+          "1": "Az új homokos lovaglópálya barna fa kerítéssel, mögötte sötét konténerépületek és őszi fák, fölöttük a dombon Krasznahorka vára kék ég alatt."
+        }
+      },
+      "start-projektu": {
+        "title": "Elindult az Ekovan",
+        "body": "Nagy örömmel jelentjük be, hogy hivatalosan elindult az Ekovan – Ökocentrum a lovaknál projekt megvalósítása, amelyet Kassa Megye Önkormányzata társfinanszírozott a Terra Incognita programból. Krasznahorkaváralján így új természeti ökoközpont jön létre, amely összeköti a lovakkal való kapcsolatot, a környezeti nevelést, a kreatív foglalkozásokat és a pihenést a természetben. Új teret nyit a gyermekes családoknak, az iskoláknak, a turistáknak és a helyi közösségnek. Köszönjük a támogatást, és várjuk, hogy hamarosan megoszthassuk veletek ezt az egyedülálló helyet.",
+        "imageAlt": {
+          "0": "Az előkészített terület drónról nyáron: elegyengetett földfelszín villanyoszloppal, mellette földút és fák, a távolban a falu és Krasznahorka vára. A sarokban sáv Kassa Megye Önkormányzata és a Košice Region logójával és a szöveggel: A projektet Kassa Megye Önkormányzata társfinanszírozta a Terra Incognita programból.",
+          "1": "Feltúrt földterület a földről nézve, mögötte markológép, zöld fák és hegyek kék, felhős ég alatt.",
+          "2": "A kész terület látványterve: sisakos kislány lovon, akit egy oktató vezet a fa kerítéses homokos lovaglópályán, mögöttük fa konténerépületek, ágyások és fák, fölöttük Krasznahorka vára.",
+          "3": "A terület terve felülről: homokos lovaglópálya, két épület terasszal és asztalokkal, onnan ösvény vezet a gyógynövényágyásokhoz és padokhoz, a szélén fasor."
+        }
+      }
+    }
   },
   "gallery": {
     "title": "Galéria",
@@ -238,6 +497,12 @@
     "previous": "Előző fotó",
     "next": "Következő fotó",
     "counter": "{current} / {total}",
+    "seasons": {
+      "spring": "Tavasz",
+      "summer": "Nyár",
+      "autumn": "Ősz",
+      "winter": "Tél"
+    },
     "photos": {
       "zima-pod-hradom": "Két fekete ló a havas karámban, fölöttük a krasznahorkai vár.",
       "deti-v-prirode": "Gyerekek a fűben egy takarón, egyikük egy bogarat tart a tenyerén.",
@@ -249,7 +514,13 @@
       "tvorive-dielne-2": "Gyerekek és szüleik a szabadtéri asztalnál festékkel gyümölcsmintákat nyomnak papírra.",
       "fotenie-s-konmi": "Farmerdzsekis kislány mosolyogva fekszik egy legelésző pej ló hátán.",
       "carousel-left": "Fehér sisakos gyerek sötét lovon, a karám fagerendája alatt, az esti ég előtt.",
-      "carousel-right": "Fehér sisakos lovas vágtat egy sötét lovon a lovardában naplementekor."
+      "carousel-right": "Fehér sisakos lovas vágtat egy sötét lovon a lovardában naplementekor.",
+      "terapeuticke-jazdenie": "Egy nő a pej ló mellett és egy kislány a nyeregben színes karikákat tartanak a fejük fölé.",
+      "lesna-pedagogika": "Gyerekek ülnek szalmabálákon egy fa asztal körül a szabadban, egy foglalkozásvezető beszél hozzájuk, előtérben egy pej ló.",
+      "tvorive-dielne-ponuka": "Gyerekek és felnőttek ülnek a szalmán egy raklapasztal körül, papírra festenek, és gallyakból meg aranyvessző virágaiból alkotnak.",
+      "senzoricke-hry-ponuka": "Gyerekek ülnek a foglalkozásvezetővel egy virágos takarón a fűben, középen kukoricával, napraforgómaggal és gabonával teli tálak a tapintásos felfedezéshez.",
+      "zoznamovanie-ponuka": "Lófarkas kislány keféli a pej lovat a fakarám mellett, körülöttük szülők és gyerekek állnak.",
+      "ekocentrum-ponuka": "Két rózsaszín kabátos gyerek egy raklapasztalnál, rajta faragott tökök, gyöngyök, filcek és más kézműves eszközök."
     }
   },
   "contact": {
@@ -262,9 +533,7 @@
     "phonePending": "A telefonszámot pótoljuk",
     "addressLabel": "Cím",
     "addressValue": "Krasznahorkaváralja, Szlovákia",
-    "socialLabel": "Közösségi oldalak",
-    "orgTitle": "Üzemeltető",
-    "orgName": "OZ Tymián – lovak a vár alatt"
+    "socialLabel": "Közösségi oldalak"
   },
   "footer": {
     "tagline": "Élmények lovakkal és erdőpedagógia Krasznahorkaváralján.",

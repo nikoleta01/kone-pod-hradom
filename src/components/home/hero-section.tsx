@@ -13,8 +13,10 @@ import { SERVICES_ANCHOR } from "./services-entry";
  * bottom of the frame, where the shots are mostly ground, so the horses and
  * the sky stay clear; from lg up the band lays the title and the buttons side
  * by side to keep it flat. On phones the video gets its own strip at the top
- * and the text follows below it, covering none of it. There the panel sits
- * on the section's own green, so it drops its border.
+ * and the text follows below it, covering none of it. There the text sits
+ * straight on the section's green with the page's usual side gutter: the
+ * panel (border, tint, its own padding) only appears from md up, where it
+ * sits over the video.
  */
 export async function HeroSection() {
   const t = await getTranslations("home");
@@ -26,8 +28,8 @@ export async function HeroSection() {
         <HeroVideo />
       </div>
 
-      <div className="relative mx-auto max-w-6xl px-4 py-5 sm:px-6 sm:py-6 md:flex md:min-h-[40rem] md:items-end md:pb-8 md:pt-20">
-        <div className="rounded-xl bg-emerald-deep/75 md:border md:border-emerald p-5 backdrop-blur-sm sm:p-8 md:w-full md:px-8 md:py-6 lg:flex lg:items-center lg:justify-between lg:gap-8">
+      <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 md:flex md:min-h-[40rem] md:items-end md:pb-8 md:pt-20">
+        <div className="md:w-full md:rounded-xl md:border md:border-emerald md:bg-emerald-deep/75 md:px-8 md:py-6 md:backdrop-blur-sm lg:flex lg:items-center lg:justify-between lg:gap-8">
           <div className="min-w-0">
             <h1 className="font-stencil text-4xl leading-[1.05] text-cream sm:text-5xl">
               {t("heroTitle")}

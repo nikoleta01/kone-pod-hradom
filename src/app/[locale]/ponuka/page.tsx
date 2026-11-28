@@ -1,9 +1,15 @@
 import type {Metadata, ResolvingMetadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {Link} from '@/i18n/navigation';
 import type {Locale} from '@/i18n/routing';
 import {PageHeader} from '@/components/page-header';
-import {services} from '@/content/services';
+import {
+  ServiceSection,
+  type ServiceDetails,
+  type ServiceNote,
+  type ServiceHighlight
+} from '@/components/service-section';
+import {photoById} from '@/content/photos';
+import {services, type Service} from '@/content/services';
 import {buildMetadata} from '@/lib/metadata';
 
 type Props = {params: Promise<{locale: Locale}>};
@@ -21,7 +27,46 @@ export default async function ServicesPage({params}: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations('services');
-  const tActions = await getTranslations('actions');
+  const tGallery = await getTranslations('gallery');
+
+  /**
+   * The facts a parent scans for, shown under each offer's heading. Age
+   * always comes first: the confirmed range from `services.ts`, else the
+   * offer's own wording (`items.<id>.age`), else "we'll settle the age by
+   * phone". Duration likewise, then capacity, then any extra facts the
+   * offer lists in `items.<id>.highlights`. Nothing here is invented.
+   */
+  function highlightsFor(service: Service): ServiceHighlight[] {
+    const item = `items.${service.id}`;
+    const facts: ServiceHighlight[] = [
+      {
+        icon: 'age',
+        label: t('ageLabel'),
+        value: service.ageRange
+          ? t('ageValue', {min: service.ageRange.min, max: service.ageRange.max})
+          : t.has(`${item}.age`)
+            ? t(`${item}.age`)
+            : t('agePending')
+      }
+    ];
+    const duration = service.durationMinutes
+      ? t('durationValue', {minutes: service.durationMinutes})
+      : t.has(`${item}.duration`)
+        ? t(`${item}.duration`)
+        : null;
+    if (duration) facts.push({icon: 'duration', label: t('durationLabel'), value: duration});
+    if (service.capacity) {
+      facts.push({
+        icon: 'capacity',
+        label: t('capacityLabel'),
+        value: t('capacityValue', {count: service.capacity})
+      });
+    }
+    if (t.has(`${item}.highlights`)) {
+      facts.push(...(t.raw(`${item}.highlights`) as ServiceHighlight[]));
+    }
+    return facts;
+  }
 
   return (
     <>
@@ -33,77 +78,55 @@ export default async function ServicesPage({params}: Props) {
       />
 
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-8 sm:px-6 md:pb-20 md:pt-12">
-        <p className="max-w-2xl text-lg leading-relaxed text-charcoal-soft">
-          {t('intro')}
-        </p>
+        {/*
+          Each offer as plain page text (see ServiceSection), not a card:
+          its name as a heading, then photo and text side by side, the photo
+          alternating left and right from md up. No rules between offers,
+          just space, enough to separate them without long empty stretches.
+        */}
+        <div className="space-y-12 md:space-y-16">
+          {services.map((service, index) => {
+            const photo = service.photoId ? photoById(service.photoId) : undefined;
+            const item = `items.${service.id}`;
 
-        <ul className="mt-12 grid gap-6 md:grid-cols-2">
-          {services.map((service) => (
-            <li
-              key={service.id}
-              className="flex flex-col rounded-xl border border-brown bg-card/25 p-7"
-            >
-              <h2 className="font-serif text-2xl text-charcoal">
-                {t(`items.${service.id}.title`)}
-              </h2>
-              <p className="mt-3 leading-relaxed text-charcoal-soft">
-                {t(`items.${service.id}.description`)}
-              </p>
-
-              {/*
-                Duration and capacity render only when the association has
-                actually supplied them. They are not invented.
-              */}
-              <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-sm text-charcoal-soft">
-                {service.ageRange ? (
-                  <div>
-                    <dt className="inline font-medium text-charcoal">
-                      {t('ageLabel')}:{' '}
-                    </dt>
-                    <dd className="inline">
-                      {t('ageValue', {
-                        min: service.ageRange.min,
-                        max: service.ageRange.max
-                      })}
-                    </dd>
-                  </div>
-                ) : null}
-                {service.durationMinutes ? (
-                  <div>
-                    <dt className="inline font-medium text-charcoal">
-                      {t('durationLabel')}:{' '}
-                    </dt>
-                    <dd className="inline">
-                      {t('durationValue', {minutes: service.durationMinutes})}
-                    </dd>
-                  </div>
-                ) : null}
-                {service.capacity ? (
-                  <div>
-                    <dt className="inline font-medium text-charcoal">
-                      {t('capacityLabel')}:{' '}
-                    </dt>
-                    <dd className="inline">
-                      {t('capacityValue', {count: service.capacity})}
-                    </dd>
-                  </div>
-                ) : null}
-              </dl>
-
-              <p className="mt-4 text-sm text-charcoal-soft">
-                {t('priceOnRequest')}
-              </p>
-
-              {/* Swap this for a real booking button once `bookable` flips. */}
-              <Link
-                href="/kontakt"
-                className="mt-6 inline-block self-start rounded-full border border-brown px-5 py-2 text-sm font-semibold text-charcoal transition hover:bg-card"
-              >
-                {tActions('contactUs')}
-              </Link>
-            </li>
-          ))}
-        </ul>
+            return (
+                <ServiceSection
+                  key={service.id}
+                  photo={
+                    photo
+                      ? {
+                          src: photo.src,
+                          alt: tGallery(`photos.${photo.id}`),
+                          position: photo.position
+                        }
+                      : undefined
+                  }
+                  photoRight={index % 2 === 1}
+                  title={t(`${item}.title`)}
+                  tagline={t.has(`${item}.tagline`) ? t(`${item}.tagline`) : undefined}
+                  summary={
+                    t.has(`${item}.summary`) ? t(`${item}.summary`) : t(`${item}.description`)
+                  }
+                  details={
+                    t.has(`${item}.details`)
+                      ? (t.raw(`${item}.details`) as ServiceDetails)
+                      : null
+                  }
+                  note={
+                    t.has(`${item}.note`)
+                      ? {
+                          ...(t.raw(`${item}.note`) as Omit<ServiceNote, 'href'>),
+                          // Link out only when the offer lives on its own page.
+                          href: service.href === '/ponuka' ? undefined : service.href
+                        }
+                      : undefined
+                  }
+                  labels={{readMore: t('readMore'), readLess: t('readLess')}}
+                  highlights={highlightsFor(service)}
+                />
+            );
+          })}
+        </div>
       </section>
     </>
   );
