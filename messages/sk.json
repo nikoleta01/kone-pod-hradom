@@ -69,10 +69,10 @@
       "instagram": "Príspevok na Instagrame"
     },
     "posts": {
-      "vianocne-fotenie": {
-        "title": "Vianočné limitované mini fotenie s koníkmi",
-        "body": "Pozývame vás na malé vianočné dobrodružstvo pod hradom Krásna Hôrka. Sviatočná dekorácia, naši štvornohí spoločníci a fotografie trochu iné než tie tradičné vianočné.",
-        "imageAlt": "Plagát: Vianočné fotenie pri koníkoch. OZ Tymian, Kone pod hradom, Krásnohorské Podhradie. Fotograf vozarova.angelika. Usmiate dievčatko v ružovej prilbe sedí s rozpaženými rukami na koni ozdobenom vianočnou girlandou."
+      "vianocne-fotenie-december": {
+        "title": "Vianočné mini fotenie s koníkmi",
+        "body": "Naše prvé vianočné fotenie dopadlo nad naše očakávania, a tak pridávame ďalší termín: od 10:00 do 12:00. Čaká vás sviatočná dekorácia, naši štvornohí spoločníci a fotografie trochu iné než tie tradičné.",
+        "imageAlt": "Plagát: Vianočné fotenie s koňmi, 5. 12., voľné termíny od 10:00 do 12:00, OZ Tymián, Krásnohorské Podhradie. Rodina sedí na balíkoch slamy v snehu pri vianočnom stromčeku, za ňou stoja gaštanový kôň s jazdcom v sedle a čierny kôň."
       }
     }
   },

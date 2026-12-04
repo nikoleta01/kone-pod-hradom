@@ -1,5 +1,5 @@
 import type {StaticImageData} from 'next/image';
-import vianocneFotenie from './images/aktualita.jpg';
+import vianocneFotenie from './images/fotenie.jpg';
 
 /**
  * The association's news, newest first.
@@ -36,6 +36,11 @@ export type NewsSource = {
 
 export type NewsPost = {
   id: string;
+  /**
+   * A seasonal watermark drawn faintly into the newest post's card, for
+   * posts that call for it. Leave it out for ordinary news.
+   */
+  decoration?: 'christmas-tree';
   /** Publish date, `YYYY-MM-DD`. */
   date: string;
   event?: NewsEvent;
@@ -45,17 +50,18 @@ export type NewsPost = {
 
 export const news: NewsPost[] = [
   {
-    id: 'vianocne-fotenie',
-    date: '2026-11-23',
-    event: {date: '2026-11-28', durationMinutes: 20, priceEur: 70},
+    id: 'vianocne-fotenie-december',
+    decoration: 'christmas-tree',
+    date: '2026-12-04',
+    event: {date: '2026-12-05', durationMinutes: 20, priceEur: 70},
     image: vianocneFotenie,
     sources: [
       {
         network: 'facebook',
         postUrl:
-          'https://www.facebook.com/photo?fbid=122175291272664165&set=a.122095710326664165'
+          'https://www.facebook.com/photo/?fbid=122177609612664165&set=a.122149393838664165'
       },
-      {network: 'instagram', postUrl: 'https://www.instagram.com/p/DfVUSIuR0o3/'}
+      {network: 'instagram', postUrl: 'https://www.instagram.com/p/DgdGkhGM_6l/'}
     ]
   }
 ];

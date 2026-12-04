@@ -145,7 +145,7 @@ export function ServiceSection({
         {title}
       </h2>
       {tagline ? (
-        <p className="mt-2 font-serif text-xl italic text-emerald">{tagline}</p>
+        <p className="mt-2 font-serif text-xl italic text-brown">{tagline}</p>
       ) : null}
 
       {highlights.length > 0 ? (
@@ -253,7 +253,7 @@ export function ServiceSection({
                   </div>
                 ) : null}
                 {details.closing ? (
-                  <p className="font-serif text-xl italic text-charcoal">
+                  <p className="font-serif text-xl italic text-brown">
                     {details.closing}
                   </p>
                 ) : null}

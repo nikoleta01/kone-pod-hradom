@@ -2,6 +2,7 @@ import Image from "next/image";
 import { getFormatter, getTranslations } from "next-intl/server";
 import {
   TbBrandFacebook,
+  TbChristmasTree,
   TbBrandInstagram,
   TbClock,
   TbCurrencyEuro,
@@ -26,11 +27,9 @@ const SOURCE_ICON = {
  * service cards and the intro (the page takes it out of the shared column
  * for that).
  *
- * The newest post gets a chestnut card, the site's one warm accent, which
- * means "new, happening now" (DESIGN.md, Accent). It sits on the beige band,
- * never against emerald. Its text is full cream, since cream at reduced
- * opacity falls below 4.5:1 on chestnut; its date is a cream pill. The card
- * holds the date, title, one paragraph, duration and price when it is an
+ * The newest post gets an emerald card with cream text, its date in a
+ * cream pill: the splash of colour on the beige band. The card holds the
+ * date, title, one paragraph, duration and price when it is an
  * event, and links to the full post on Facebook and Instagram.
  *
  * Older posts follow as dated lines under a brown rule. Images keep their
@@ -73,9 +72,25 @@ export async function NewsEntry() {
           {t("title")}
         </h2>
 
-        <article className="mt-6 grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-5 rounded-xl bg-chestnut p-4 text-cream sm:mt-8 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-x-8 sm:p-6">
+        <article className="relative isolate mt-6 grid grid-cols-[7rem_minmax(0,1fr)] gap-x-4 gap-y-5 overflow-hidden rounded-xl border border-emerald-deep bg-emerald p-4 text-cream sm:mt-8 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-x-8 sm:p-6">
+          {/*
+            A seasonal watermark: a thin outline tree in a lighter green,
+            tucked into the corner behind the text (-z-10 inside the card's
+            own stacking context, so it sits under the content but over the
+            card's ground). Decorative only. The faintness is `opacity` on
+            the whole drawing, not a see-through colour: the icon's trunk
+            starts on the tree's bottom line, and a see-through stroke would
+            paint the overlap twice and show it brighter.
+          */}
+          {latest.decoration === "christmas-tree" ? (
+            <TbChristmasTree
+              aria-hidden="true"
+              strokeWidth={1}
+              className="pointer-events-none absolute -bottom-6 -right-6 -z-10 h-44 w-44 rotate-6 text-emerald-soft opacity-15 sm:h-60 sm:w-60"
+            />
+          ) : null}
           {latest.image ? (
-            <div className="self-start overflow-hidden rounded-xl sm:row-span-2">
+            <div className="self-start overflow-hidden rounded-xl border border-cream/40 sm:row-span-2">
               <Image
                 src={latest.image}
                 alt={t(`posts.${latest.id}.imageAlt`)}
@@ -91,7 +106,7 @@ export async function NewsEntry() {
           >
             <time
               dateTime={shownDate(latest)}
-              className="inline-block rounded-full bg-cream px-3 py-0.5 text-xs font-semibold uppercase tracking-wide text-chestnut"
+              className="inline-block rounded-full bg-cream px-3 py-0.5 text-xs font-semibold uppercase tracking-wide text-emerald-deep"
             >
               {formatDate(shownDate(latest), Boolean(event))}
             </time>
@@ -103,65 +118,72 @@ export async function NewsEntry() {
           <div
             className={`col-span-2 sm:col-span-1 sm:self-start ${latest.image ? "sm:col-start-2" : "sm:col-span-2"}`}
           >
-            <p className="max-w-xl leading-relaxed text-cream">
+            <p className="max-w-xl leading-relaxed text-cream/90">
               {t(`posts.${latest.id}.body`)}
             </p>
 
-            {event &&
-            (event.durationMinutes !== undefined ||
-              event.priceEur !== undefined) ? (
-              <dl className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-cream">
-                {event.durationMinutes !== undefined ? (
-                  <div className="flex items-center gap-2">
-                    <TbClock
-                      className="h-5 w-5 shrink-0 text-cream"
-                      aria-hidden="true"
-                    />
-                    <dt className="sr-only">{t("labels.duration")}</dt>
-                    <dd className="font-semibold">
-                      {t("duration", { minutes: event.durationMinutes })}
-                    </dd>
-                  </div>
-                ) : null}
-                {event.priceEur !== undefined ? (
-                  <div className="flex items-center gap-2">
-                    <TbCurrencyEuro
-                      className="h-5 w-5 shrink-0 text-cream"
-                      aria-hidden="true"
-                    />
-                    <dt className="sr-only">{t("labels.price")}</dt>
-                    <dd className="font-semibold">
-                      {format.number(event.priceEur, {
-                        style: "currency",
-                        currency: "EUR",
-                        maximumFractionDigits: 0,
-                      })}
-                    </dd>
-                  </div>
-                ) : null}
-              </dl>
-            ) : null}
+            {/*
+              Duration, price and the post links: each on its own line below
+              lg, all on one line from lg up, where the text column has the
+              room.
+            */}
+            <div className="mt-4 flex flex-col gap-y-1 lg:flex-row lg:flex-wrap lg:items-center lg:gap-x-6">
+              {event &&
+              (event.durationMinutes !== undefined ||
+                event.priceEur !== undefined) ? (
+                <dl className="flex flex-col gap-y-2 text-cream lg:flex-row lg:gap-x-6">
+                  {event.durationMinutes !== undefined ? (
+                    <div className="flex items-center gap-2">
+                      <TbClock
+                        className="h-5 w-5 shrink-0 text-cream"
+                        aria-hidden="true"
+                      />
+                      <dt className="sr-only">{t("labels.duration")}</dt>
+                      <dd className="font-semibold">
+                        {t("duration", { minutes: event.durationMinutes })}
+                      </dd>
+                    </div>
+                  ) : null}
+                  {event.priceEur !== undefined ? (
+                    <div className="flex items-center gap-2">
+                      <TbCurrencyEuro
+                        className="h-5 w-5 shrink-0 text-cream"
+                        aria-hidden="true"
+                      />
+                      <dt className="sr-only">{t("labels.price")}</dt>
+                      <dd className="font-semibold">
+                        {format.number(event.priceEur, {
+                          style: "currency",
+                          currency: "EUR",
+                          maximumFractionDigits: 0,
+                        })}
+                      </dd>
+                    </div>
+                  ) : null}
+                </dl>
+              ) : null}
 
-            {sources.length > 0 ? (
-              <ul className="mt-3 flex flex-wrap gap-x-6">
-                {sources.map((source) => {
-                  const Icon = SOURCE_ICON[source.network];
-                  return (
-                    <li key={source.network}>
-                      <a
-                        href={source.postUrl ?? site.social[source.network]}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex min-h-11 items-center gap-2 font-semibold text-cream underline underline-offset-4 hover:no-underline"
-                      >
-                        <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
-                        {t(`source.${source.network}`)}
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : null}
+              {sources.length > 0 ? (
+                <ul className="flex flex-col lg:flex-row lg:gap-x-6">
+                  {sources.map((source) => {
+                    const Icon = SOURCE_ICON[source.network];
+                    return (
+                      <li key={source.network}>
+                        <a
+                          href={source.postUrl ?? site.social[source.network]}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex min-h-11 items-center gap-2 font-semibold text-cream underline underline-offset-4 hover:text-cream/80"
+                        >
+                          <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
+                          {t(`source.${source.network}`)}
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              ) : null}
+            </div>
           </div>
         </article>
 
